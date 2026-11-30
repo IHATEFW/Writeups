@@ -1,3 +1,4 @@
+La máquina Bounty Hacker de la plataforma TryHackMe.com es una máquina de dificultad "Fácil", ambientada en el universo de Cowboy Bebop, que nos enseña lo valioso que resulta un acceso FTP anónimo mal configurado. A partir de él recuperamos un diccionario de contraseñas y una nota firmada por el usuario lin, con esa información lanzamos un ataque de fuerza bruta contra SSH con Hydra para dar con sus credenciales, ganamos acceso al sistema y, finalmente, abusamos de un permiso sudo mal otorgado sobre el binario tar (apoyándonos en GTFOBins) para escalar privilegios y convertirnos en root.
 
 # BOUNTY HACKER
 
