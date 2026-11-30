@@ -76,12 +76,22 @@ Pegamos la flag de user.txt en la sala y nos la da como correcta.
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
 
+Ya como el usuario lin, comenzaremos la fase de escalada de privilegios. Lo primero que haremos será ejecutar el comando sudo -l para listar qué comandos podemos ejecutar como otro usuario mediante sudo, introducimos la contraseña de lin y vemos algo muy interesante: podemos ejecutar el binario /bin/tar como el usuario root sin restricciones.
+
 <img width="1461" height="900" alt="bounty18" src="https://github.com/user-attachments/assets/39834848-6e07-4b75-a8b9-0ffc8b192e9b" />
+
+Buscaremos en la web de GTFOBins, que es un repositorio donde se documenta cómo abusar de binarios legítimos del sistema para romper restricciones, en este caso buscamos el binario tar y vemos que, si contamos con permisos sudo sobre él, podemos generar una shell interactiva aprovechando la opción --checkpoint junto con --checkpoint-action, ya que esta última nos permite ejecutar un comando (en este caso /bin/sh) durante el proceso.
 
 <img width="1881" height="906" alt="bounty19" src="https://github.com/user-attachments/assets/37825181-6163-41a0-88e3-96f03ce35826" />
 
+Copiamos el comando de GTFOBins y lo ejecutamos anteponiendo sudo -u root, de esta forma tar correrá como root y nos entregará una shell con sus privilegios. Lo lanzamos, verificamos con whoami y confirmamos que ¡ya somos el usuario root!
+
 <img width="1881" height="906" alt="bounty20" src="https://github.com/user-attachments/assets/2e8fafe2-30e2-4684-a7d8-b5bb935b2f7c" />
 
+Como ya somos root, nos dirigimos al directorio /root y encontramos la última flag en el archivo root.txt, la leemos con cat y la copiamos para pegarla en la web de TryHackMe.
+
 <img width="1881" height="906" alt="bounty21" src="https://github.com/user-attachments/assets/90866a3c-5e1d-4037-bb18-f1e6b5262916" />
+
+Pegamos la flag de root.txt en la sala y listo, ¡máquina hackeada! . .
 
 <img width="1881" height="906" alt="bounty22" src="https://github.com/user-attachments/assets/6a3b7dee-b2bd-4e5c-b003-1f9673e67bb3" />
