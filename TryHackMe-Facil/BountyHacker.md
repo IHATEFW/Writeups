@@ -24,15 +24,27 @@ Una vez ya tenemos los puertos identificados, seguiremos enumerando con nmap, pe
 
 <img width="1906" height="905" alt="bounty5" src="https://github.com/user-attachments/assets/64753b67-8a62-4945-a25e-19496bf6c02f" />
 
+Ahora revisaremos la web del puerto 80, en la cual nos encontramos con una temática del anime Cowboy Bebop, con una imagen de la tripulación y algunos diálogos de los personajes, pero nada que a simple vista nos sirva para avanzar, así que seguiremos enumerando.
+
 <img width="1906" height="905" alt="bounty6" src="https://github.com/user-attachments/assets/0c8c4849-fdce-43a3-be66-7969bfa266c8" />
+
+Volveremos a la terminal y lanzaremos un descubrimiento de directorios y archivos con la herramienta feroxbuster para ver si existe algún recurso oculto en la web, encontramos directorios como /images, /javascript y la imagen crew.jpg, pero nada que nos aporte un vector de entrada, por lo que descartamos el puerto 80 y centramos nuestra atención en el servicio FTP.
 
 <img width="1906" height="905" alt="bounty7" src="https://github.com/user-attachments/assets/7940dffa-4c65-4864-b1f3-40bc43f8ab7b" />
 
+Como el servicio FTP corre con vsftpd, intentaremos un inicio de sesión anónimo utilizando el usuario Anonymous, y para nuestra sorpresa el login es exitoso, lo que nos indica que el FTP permite acceso anónimo. Una vez dentro, listamos el contenido con el comando dir y vemos dos archivos interesantes: locks.txt y task.txt, los cuales nos descargaremos a nuestra máquina atacante con el comando get.
+
 <img width="1895" height="809" alt="bounty8" src="https://github.com/user-attachments/assets/0790207e-1847-4b80-a6f5-48fd68de85f6" />
+
+Leeremos el primer archivo, locks.txt, y nos damos cuenta de que se trata de un listado de posibles contraseñas, es decir, un diccionario que posteriormente podremos utilizar para un ataque de fuerza bruta.
 
 <img width="1891" height="909" alt="bounty9" src="https://github.com/user-attachments/assets/fc17f7ce-ad1f-4d74-b7eb-435d7fc8d781" />
 
+Ahora leeremos el segundo archivo, task.txt, el cual contiene una pequeña lista de tareas y, lo más importante, se encuentra firmado por el usuario "lin", por lo que ya tenemos un nombre de usuario válido que podríamos asociar al diccionario de contraseñas que encontramos.
+
 <img width="1907" height="419" alt="bounty10" src="https://github.com/user-attachments/assets/42ed1359-bdf6-4f07-81bc-952601fd1bdc" />
+
+Con esta información respondemos la primera pregunta de la sala de TryHackMe, que nos consulta quién escribió la lista de tareas, siendo la respuesta el usuario lin.
 
 <img width="1905" height="894" alt="bounty11" src="https://github.com/user-attachments/assets/35e85aa1-6da9-4fb5-b5f9-b99afa812339" />
 
