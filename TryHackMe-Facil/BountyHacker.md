@@ -35,6 +35,22 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 <img width="1905" height="912" alt="bounty14" src="https://github.com/user-attachments/assets/9e1736d2-d928-4ff9-ab68-678f4c088683" />
 
+<img width="1905" height="912" alt="bounty15" src="https://github.com/user-attachments/assets/b9faf7a1-c146-476f-9cac-3d9859af5b37" />
+
+<img width="1521" height="341" alt="bounty16" src="https://github.com/user-attachments/assets/2ada4a96-db53-4dcd-8561-7d7efeac1cb5" />
+
+<img width="1911" height="905" alt="bounty17" src="https://github.com/user-attachments/assets/7e8543b4-7e31-4d73-b72c-7f2b84c933eb" />
+
+<img width="1461" height="900" alt="bounty18" src="https://github.com/user-attachments/assets/39834848-6e07-4b75-a8b9-0ffc8b192e9b" />
+
+<img width="1881" height="906" alt="bounty19" src="https://github.com/user-attachments/assets/37825181-6163-41a0-88e3-96f03ce35826" />
+
+<img width="1881" height="906" alt="bounty20" src="https://github.com/user-attachments/assets/2e8fafe2-30e2-4684-a7d8-b5bb935b2f7c" />
+
+<img width="1881" height="906" alt="bounty21" src="https://github.com/user-attachments/assets/90866a3c-5e1d-4037-bb18-f1e6b5262916" />
+
+<img width="1881" height="906" alt="bounty22" src="https://github.com/user-attachments/assets/6a3b7dee-b2bd-4e5c-b003-1f9673e67bb3" />
+
 ## 💣 EXPLOTACIÓN
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
