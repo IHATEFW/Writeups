@@ -12,9 +12,15 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 ## 🔎 ENUMERACIÓN
 
+Comenzaremos con la fase de enumeración/reconocimiento, en primera instancia, lanzaremos una traza ICMP con el comando ping a la dirección ip que nos entregaron, esto para comprobar si la máquina víctima está encendida, vemos que efectivamente responde. A su vez le lanzamos un ping con la opción -R para registrar la ruta, lo que nos indica que estamos pasando por nodos intermediarios tanto en la ida como en la vuelta, por eso el TTL es 62 y no 64, valor que nos sugiere que nos enfrentamos a una máquina Linux.
+
 <img width="1852" height="851" alt="bounty3" src="https://github.com/user-attachments/assets/eaea17a5-0795-427c-bff2-f1ba60479396" />
 
+Realizaremos un escaneo de puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima. Una vez ejecutado, podemos darnos cuenta que existen los puertos abiertos 21, 22 y 80, correspondientes a los servicios FTP, SSH y HTTP.
+
 <img width="1916" height="649" alt="bounty4" src="https://github.com/user-attachments/assets/a385613a-5c68-49ad-9ad1-bc44dcc99ec8" />
+
+Una vez ya tenemos los puertos identificados, seguiremos enumerando con nmap, pero esta vez indicándole que nos arroje un conjunto básico de scripts de reconocimiento y que nos enumere la versión de dichos servicios. Al ejecutarlo podemos visualizar información valiosa: el puerto 21 corre vsftpd 3.0.5, el puerto 22 corre OpenSSH 8.2p1 sobre Ubuntu y el puerto 80 un Apache httpd 2.4.41, lo cual nos confirma además que se trata de un Ubuntu.
 
 <img width="1906" height="905" alt="bounty5" src="https://github.com/user-attachments/assets/64753b67-8a62-4945-a25e-19496bf6c02f" />
 
