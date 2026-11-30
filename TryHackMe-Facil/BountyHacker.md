@@ -48,17 +48,33 @@ Con esta información respondemos la primera pregunta de la sala de TryHackMe, q
 
 <img width="1905" height="894" alt="bounty11" src="https://github.com/user-attachments/assets/35e85aa1-6da9-4fb5-b5f9-b99afa812339" />
 
+## 💣 EXPLOTACIÓN
+
+Como ya tenemos un nombre de usuario válido (lin) y un diccionario de contraseñas (locks.txt), lanzaremos un ataque de fuerza bruta contra el servicio SSH con la herramienta Hydra, indicándole el usuario con -l y el diccionario con -P. Lo arrojamos y, tras unos segundos, Hydra nos reporta una contraseña válida: RedDr4gonSynd1cat3.
+
 <img width="1905" height="492" alt="bounty12" src="https://github.com/user-attachments/assets/13c14c1a-569a-4da8-a0e5-7547221df289" />
+
+Con las credenciales en mano, nos conectamos por SSH al usuario lin, introducimos la contraseña que encontramos y ganamos acceso a la máquina víctima. Comprobamos con el comando whoami que efectivamente somos el usuario lin. ¡Ya tenemos acceso al sistema!
 
 <img width="1316" height="916" alt="bounty13" src="https://github.com/user-attachments/assets/34891309-8285-47e8-bad6-127da01e14e0" />
 
+Aprovechando este punto, respondemos la pregunta de la sala que nos consulta qué servicio podemos atacar por fuerza bruta con el archivo de texto encontrado, siendo la respuesta SSH.
+
 <img width="1905" height="912" alt="bounty14" src="https://github.com/user-attachments/assets/9e1736d2-d928-4ff9-ab68-678f4c088683" />
+
+Y también la pregunta que nos pide la contraseña del usuario, que como ya vimos es RedDr4gonSynd1cat3.
 
 <img width="1905" height="912" alt="bounty15" src="https://github.com/user-attachments/assets/b9faf7a1-c146-476f-9cac-3d9859af5b37" />
 
+Una vez dentro de la máquina, nos situamos en el directorio del usuario lin y, dentro de Desktop, encontramos la primera flag en el archivo user.txt, la leemos con cat y la copiamos para pegarla en la web de TryHackMe.
+
 <img width="1521" height="341" alt="bounty16" src="https://github.com/user-attachments/assets/2ada4a96-db53-4dcd-8561-7d7efeac1cb5" />
 
+Pegamos la flag de user.txt en la sala y nos la da como correcta.
+
 <img width="1911" height="905" alt="bounty17" src="https://github.com/user-attachments/assets/7e8543b4-7e31-4d73-b72c-7f2b84c933eb" />
+
+## 🔑 ESCALADA DE PRIVILEGIOS
 
 <img width="1461" height="900" alt="bounty18" src="https://github.com/user-attachments/assets/39834848-6e07-4b75-a8b9-0ffc8b192e9b" />
 
@@ -69,7 +85,3 @@ Con esta información respondemos la primera pregunta de la sala de TryHackMe, q
 <img width="1881" height="906" alt="bounty21" src="https://github.com/user-attachments/assets/90866a3c-5e1d-4037-bb18-f1e6b5262916" />
 
 <img width="1881" height="906" alt="bounty22" src="https://github.com/user-attachments/assets/6a3b7dee-b2bd-4e5c-b003-1f9673e67bb3" />
-
-## 💣 EXPLOTACIÓN
-
-## 🔑 ESCALADA DE PRIVILEGIOS
