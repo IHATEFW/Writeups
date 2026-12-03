@@ -43,6 +43,20 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 <img width="1831" height="851" alt="publi18" src="https://github.com/user-attachments/assets/1e1415bf-9296-42de-9853-eb95cbe4a7d6" />
 
+<img width="1836" height="909" alt="publi19" src="https://github.com/user-attachments/assets/d21a007f-ea32-4cfb-80ea-162056e0aa8c" />
+
+<img width="1836" height="909" alt="publi20" src="https://github.com/user-attachments/assets/fc68630e-be0c-4cba-a4a1-4352ffc67082" />
+
+<img width="1836" height="909" alt="publi21" src="https://github.com/user-attachments/assets/f1b72f96-2971-4ed4-bb05-d476c127b39f" />
+
+<img width="1836" height="909" alt="publi22" src="https://github.com/user-attachments/assets/4975d297-4fcc-4caf-a840-c956dc7f0334" />
+
+<img width="1836" height="909" alt="publi23" src="https://github.com/user-attachments/assets/711874f8-706c-4557-abb2-8cc52c027868" />
+
+<img width="1836" height="909" alt="publi24" src="https://github.com/user-attachments/assets/8cb7c329-ae16-4b53-9559-f0bb625cc3bb" />
+
+<img width="1836" height="909" alt="publi25" src="https://github.com/user-attachments/assets/6ee498c0-edae-4e4f-8e5f-f260e80863d8" />
+
 ## 💣 EXPLOTACIÓN
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
