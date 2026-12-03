@@ -32,7 +32,7 @@ nmap -p22,80 -sCV -vvv -oN recon 10.64.178.30
 
 <img width="1875" height="884" alt="publi5" src="https://github.com/user-attachments/assets/9f722e39-5976-4e92-8556-62c4adfd77ab" />
 
-Ahora, enumeraremos los directorios y archivos de la web del puerto 80 con la herramienta gobuster, indicándole un diccionario y un conjunto de extensiones a fuzzear, de primeras logramos descubrir el directorio /images y el /index.html.
+Ahora, enumeraremos los directorios y archivos de la web del puerto 80 con la herramienta gobuster, indicándole un diccionario y un conjunto de extensiones a fuzzear, de primeras logramos descubrir el directorio /images y el /index.html
 
 ```bash
 gobuster dir -u http://10.64.178.30/ -w /usr/share/seclists/Discovery/Web-Content/DirBuster-2007_directory-list-2.3-medium.txt -x php,html,txt,py,rb,log,zip,bak -t 200
