@@ -33,6 +33,16 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 <img width="1890" height="884" alt="publi13" src="https://github.com/user-attachments/assets/0e99b4b0-9b81-44f5-9242-a82be3489c6b" />
 
+<img width="1890" height="884" alt="publi14" src="https://github.com/user-attachments/assets/19f9181d-1330-42ce-9c16-bb135625878f" />
+
+<img width="1856" height="459" alt="publi15" src="https://github.com/user-attachments/assets/351cd3ab-bb73-4d66-a972-dbda8aba8bbe" />
+
+<img width="1856" height="701" alt="publi16" src="https://github.com/user-attachments/assets/8d56d18d-d192-4004-be90-07b132aafa6f" />
+
+<img width="1846" height="522" alt="publi17" src="https://github.com/user-attachments/assets/36282f68-05f4-413a-aaa9-42a8496a31f1" />
+
+<img width="1831" height="851" alt="publi18" src="https://github.com/user-attachments/assets/1e1415bf-9296-42de-9853-eb95cbe4a7d6" />
+
 ## 💣 EXPLOTACIÓN
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
