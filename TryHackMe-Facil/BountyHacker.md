@@ -62,7 +62,7 @@ Aprovechando este punto, respondemos la pregunta de la sala que nos consulta qu�
 
 <img width="1905" height="912" alt="bounty14" src="https://github.com/user-attachments/assets/9e1736d2-d928-4ff9-ab68-678f4c088683" />
 
-Y también la pregunta que nos pide la contraseña del usuario, que como ya vimos es RedDr4gonSynd1cat3.
+Y también la pregunta que nos pide la contraseña del usuario, que como ya vimos es RedDr4gonSynd1cat3
 
 <img width="1905" height="912" alt="bounty15" src="https://github.com/user-attachments/assets/b9faf7a1-c146-476f-9cac-3d9859af5b37" />
 
