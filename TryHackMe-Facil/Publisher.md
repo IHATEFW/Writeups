@@ -56,7 +56,7 @@ Una vez termina la ejecución de feroxbuster, visualizamos que existe un directo
 
 <img width="1875" height="884" alt="publi9" src="https://github.com/user-attachments/assets/a329e613-0324-4c1c-84f8-ab7fb9877619" />
 
-Navegamos hacia la ruta /spip/ y con la extensión Wappalyzer (que actúa como un detector de tecnologías a nivel de navegador) confirmamos que el CMS que está corriendo es SPIP en su versión 4.2.0, sobre lenguaje PHP y la librería jQuery.
+Navegamos hacia la ruta /spip/ y con la extensión Wappalyzer (que actúa como un detector de tecnologías a nivel de navegador) confirmamos que el CMS que está corriendo es SPIP en su versión 4.2.0, sobre lenguaje PHP y la librería jQuery
 
 <img width="1019" height="884" alt="publi10" src="https://github.com/user-attachments/assets/37505a8e-3024-4f0f-9302-79a1535248ac" />
 
