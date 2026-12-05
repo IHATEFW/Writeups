@@ -170,7 +170,21 @@ echo $PATH
 
 <img width="1836" height="909" alt="publi27" src="https://github.com/user-attachments/assets/db80e32a-0bfa-4d38-95de-adac4129d113" />
 
+Creamos en /var/tmp nuestro archivo malicioso con el nombre exacto de la función que el script invoca sin ruta absoluta, `validate_container_id`, y le damos permisos de ejecución con chmod +x, verificando con ls que quedó ejecutable para intentar que se ejecute en lugar del comando legítimo.
+
+```bash
+chmod +x validate_container_id
+ls -tlr
+```
+
 <img width="1907" height="914" alt="publi28" src="https://github.com/user-attachments/assets/e05f2882-548f-422f-8c49-f711fdcb9fde" />
+
+Ejecutamos de nuevo el binario SUID /usr/sbin/run_container e introducimos un valor para disparar la llamada a validate_container_id; sin embargo, vemos que sigue apareciendo el error "command not found". Esto ocurre porque los binarios SUID sanean por seguridad la variable PATH heredada del entorno, de modo que nuestro secuestro de PATH mediante export no llega a prosperar. Probamos entonces a ejecutar directamente el script /opt/run_container.sh y, aunque nos devuelve un "permission denied" al socket de Docker, confirmamos algo clave: el script sí es accesible para nuestro usuario.
+
+```bash
+/usr/sbin/run_container
+/opt/run_container.sh
+```
 
 <img width="1907" height="914" alt="publi29" src="https://github.com/user-attachments/assets/e36af6a4-d864-4e33-bb9b-95c882e8d39c" />
 
