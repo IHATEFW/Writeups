@@ -169,3 +169,15 @@ echo $PATH
 ```
 
 <img width="1836" height="909" alt="publi27" src="https://github.com/user-attachments/assets/db80e32a-0bfa-4d38-95de-adac4129d113" />
+
+<img width="1907" height="914" alt="publi28" src="https://github.com/user-attachments/assets/e05f2882-548f-422f-8c49-f711fdcb9fde" />
+
+<img width="1907" height="914" alt="publi29" src="https://github.com/user-attachments/assets/e36af6a4-d864-4e33-bb9b-95c882e8d39c" />
+
+<img width="1907" height="914" alt="publi30" src="https://github.com/user-attachments/assets/664288f6-75dc-474b-bbfc-b861d4297d4c" />
+
+<img width="1907" height="914" alt="publi31" src="https://github.com/user-attachments/assets/a606fcc0-9da7-4ee9-8542-6619dbf12e85" />
+
+<img width="1907" height="914" alt="publi32" src="https://github.com/user-attachments/assets/0abb0034-a6f5-4c86-8585-216063eabae9" />
+
+<img width="1907" height="914" alt="publi33" src="https://github.com/user-attachments/assets/9059eede-b3c7-43da-a70d-1e35af7002c3" />
