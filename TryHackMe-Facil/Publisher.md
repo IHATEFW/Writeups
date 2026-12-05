@@ -179,7 +179,7 @@ ls -tlr
 
 <img width="1907" height="914" alt="publi28" src="https://github.com/user-attachments/assets/e05f2882-548f-422f-8c49-f711fdcb9fde" />
 
-Ejecutamos de nuevo el binario SUID /usr/sbin/run_container e introducimos un valor para disparar la llamada a validate_container_id; sin embargo, vemos que sigue apareciendo el error "command not found". Esto ocurre porque los binarios SUID sanean por seguridad la variable PATH heredada del entorno, de modo que nuestro secuestro de PATH mediante export no llega a prosperar. Probamos entonces a ejecutar directamente el script /opt/run_container.sh y, aunque nos devuelve un "permission denied" al socket de Docker, confirmamos algo clave: el script sí es accesible para nuestro usuario, por lo tanto, en otra terminal nos ponemos en escucha con la herramienta netcat por el puerto 4444, entonces cuando lanzamos el script ganamos nuevamente acceso como think
+Ejecutamos de nuevo el binario SUID /usr/sbin/run_container e introducimos un valor para disparar la llamada a validate_container_id; sin embargo, vemos que sigue apareciendo el error "command not found". Esto ocurre porque los binarios SUID sanean por seguridad la variable PATH heredada del entorno, de modo que nuestro secuestro de PATH mediante export no llega a prosperar. Probamos entonces a ejecutar directamente el script /opt/run_container.sh y, aunque nos devuelve un "permission denied" al socket de Docker, confirmamos algo clave: el script sí es accesible para nuestro usuario, por lo tanto, en otra terminal nos ponemos en escucha con la herramienta netcat por el puerto 4444, entonces cuando lanzamos el script ganamos nuevamente acceso como think.
 
 ```bash
 /usr/sbin/run_container
