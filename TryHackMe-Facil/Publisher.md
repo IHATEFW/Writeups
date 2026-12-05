@@ -211,6 +211,15 @@ cat root.txt
 
 <img width="1907" height="914" alt="publi31" src="https://github.com/user-attachments/assets/a606fcc0-9da7-4ee9-8542-6619dbf12e85" />
 
+Listamos el directorio /root y volvemos a leer la flag root.txt para copiarla y pegarla en la web de TryHackMe.
+
+```bash
+ls -tlr
+cat root.txt
+```
+
 <img width="1907" height="914" alt="publi32" src="https://github.com/user-attachments/assets/0abb0034-a6f5-4c86-8585-216063eabae9" />
+
+La pegamos y listo, máquina hackeada . .
 
 <img width="1907" height="914" alt="publi33" src="https://github.com/user-attachments/assets/9059eede-b3c7-43da-a70d-1e35af7002c3" />
