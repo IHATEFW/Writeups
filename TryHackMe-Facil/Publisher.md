@@ -188,7 +188,26 @@ Ejecutamos de nuevo el binario SUID /usr/sbin/run_container e introducimos un va
 
 <img width="1907" height="914" alt="publi29" src="https://github.com/user-attachments/assets/e36af6a4-d864-4e33-bb9b-95c882e8d39c" />
 
+Investigando el directorio /opt descubrimos que, si bien no podemos leer el subdirectorio /opt/containerd, el propio script /opt/run_container.sh SÍ es escribible por nuestro usuario, lo cual constituye la verdadera mala configuración. Aprovechamos esto para sobrescribir su contenido con un payload que le ponga el bit SUID a /bin/bash, de modo que cuando el binario SUID run_container ejecute este script como root, nuestra bash quede con privilegios de superusuario. Comprobamos que de momento /bin/bash aún no tiene el bit SUID activado.
+
+```bash
+echo "chmod u+s /bin/bash" > run_container.sh
+cat run_container.sh
+ls -tlr /bin/bash
+```
+
 <img width="1907" height="914" alt="publi30" src="https://github.com/user-attachments/assets/664288f6-75dc-474b-bbfc-b861d4297d4c" />
+
+Ejecutamos /usr/sbin/run_container, que a su vez corre como root nuestro script /opt/run_container.sh modificado, y al volver a listar /bin/bash comprobamos que ahora tiene el bit SUID activado (-rwsr-xr-x). Lanzamos entonces `bash -p` para conservar los privilegios del propietario del binario y con whoami confirmamos que ¡ya somos root! Nos dirigimos al directorio /root, leemos el archivo root.txt y obtenemos la flag final.
+
+```bash
+/usr/sbin/run_container
+ls -tlr /bin/bash
+bash -p
+whoami
+cd /root
+cat root.txt
+```
 
 <img width="1907" height="914" alt="publi31" src="https://github.com/user-attachments/assets/a606fcc0-9da7-4ee9-8542-6619dbf12e85" />
 
