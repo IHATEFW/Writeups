@@ -188,7 +188,7 @@ Ejecutamos de nuevo el binario SUID /usr/sbin/run_container e introducimos un va
 
 <img width="1907" height="914" alt="publi29" src="https://github.com/user-attachments/assets/e36af6a4-d864-4e33-bb9b-95c882e8d39c" />
 
-Investigando el directorio /opt descubrimos que, si bien no podemos leer el subdirectorio /opt/containerd, el propio script /opt/run_container.sh SÍ es escribible por nuestro usuario, lo cual constituye la verdadera mala configuración. Aprovechamos esto para sobrescribir su contenido con un payload que le ponga el bit SUID a /bin/bash, de modo que cuando el binario SUID run_container ejecute este script como root, nuestra bash quede con privilegios de superusuario. Comprobamos que de momento /bin/bash aún no tiene el bit SUID activado.
+Ya ganamos acceso nuevamente como think, ya podemos listar el directorio /opt, tambien descubrimos que, si bien no podemos leer el subdirectorio /opt/containerd, el propio script /opt/run_container.sh SÍ es escribible por nuestro usuario, lo cual constituye la verdadera mala configuración. Aprovechamos esto para sobrescribir su contenido con un payload que le ponga el bit SUID a /bin/bash, de modo que cuando el binario SUID run_container ejecute este script como root, nuestra bash quede con privilegios de superusuario. Comprobamos que de momento /bin/bash aún no tiene el bit SUID activado.
 
 ```bash
 echo "chmod u+s /bin/bash" > run_container.sh
