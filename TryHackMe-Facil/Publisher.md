@@ -108,6 +108,17 @@ sudo nc -nvlp 443
 
 <img width="1846" height="522" alt="publi17" src="https://github.com/user-attachments/assets/36282f68-05f4-413a-aaa9-42a8496a31f1" />
 
+Ya en la máquina víctima, al tratarse de una reverse shell no interactiva (una simple conexión de netcat), procederemos a realizar tratamiento de la TTY, para que tengamos una terminal estable, que podamos ejecutar CTRL + L y se nos limpie la pantalla, que podamos ejecutar CTRL + C y la reverse shell no se caíga, esto lo haremos con los siguientes comandos:
+
+```bash
+script /dev/null -c bash
+CTRL + Z
+stty raw -echo;fg
+reset xterm
+export TERM=xterm && export SHELL=bash
+stty rows 50 columns 236
+```
+
 Enumerando el sistema de archivos del contenedor, nos dirigimos al directorio /home y encontramos al usuario think. Dentro de su directorio personal encontramos el archivo user.txt, lo leemos y obtenemos la primera flag.
 
 <img width="1831" height="851" alt="publi18" src="https://github.com/user-attachments/assets/1e1415bf-9296-42de-9853-eb95cbe4a7d6" />
