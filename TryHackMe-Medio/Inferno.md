@@ -8,7 +8,7 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 <img width="1869" height="916" alt="inferno1" src="https://github.com/user-attachments/assets/97b8da13-7ba4-4462-8f79-0adc12ab7cbf" />
 
-Una vez desplegada la máquina, TryHackMe nos muestra el panel de información con el estado de la máquina y la dirección ip de la víctima que utilizaremos durante toda la resolución.
+Una vez desplegada la máquina, TryHackMe nos muestra el panel de información con el estado de la máquina y la dirección ip de la máquina víctima que utilizaremos durante toda la resolución.
 
 <img width="1869" height="916" alt="inferno2" src="https://github.com/user-attachments/assets/33d47023-c86d-4053-aab4-f8b672492de0" />
 
