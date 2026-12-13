@@ -130,7 +130,7 @@ Ya como www-data, leemos el archivo /etc/passwd para enumerar los usuarios váli
 
 <img width="1876" height="877" alt="inferno22" src="https://github.com/user-attachments/assets/d0224edd-ee84-4ee6-90db-dc519777d578" />
 
-Nos dirigimos al directorio /home/dante y vemos el archivo local.txt (la primera flag), pero sus permisos (-rw-------) indican que solo dante puede leerlo, por lo que todavía no podemos. También vemos su carpeta Desktop con archivos temáticos (paradiso.txt, purgatorio.txt, inferno.txt). Nótese cómo el demonio vuelve a interrumpirnos, botándonos la sesión y reseteando el directorio en pleno comando.
+Nos dirigimos al directorio /home/dante y vemos el archivo local.txt (la primera flag), pero sus permisos (-rw-------) indican que solo dante puede leerlo, por lo que todavía no podemos. También vemos su carpeta Desktop con archivos temáticos (paradiso.txt, purgatorio.txt, inferno.txt). Nótese cómo el demonio vuelve a interrumpirnos, botándonos la sesión y reseteando el directorio en plena ejecución de un comando.
 
 <img width="1876" height="877" alt="inferno23" src="https://github.com/user-attachments/assets/f6ec11aa-d4fd-41e6-87b8-1d6fcba196d5" />
 
