@@ -47,7 +47,7 @@ nmap -p21,22,80,443 -sCV -vvv -oN recon 10.64.177.86
 
 <img width="1888" height="886" alt="inferno7" src="https://github.com/user-attachments/assets/cb281643-9122-4cc4-8d54-cd53958dae90" />
 
-Ahora revisaremos la web del puerto 80, en la cual podemos visualizar una página temática de la Divina Comedia, con un fragmento del Infierno de Dante en italiano y la famosa ilustración de los círculos del Infierno. A simple vista no hay nada funcional, solo contenido estático.
+Ahora revisaremos la web del puerto 80, en la cual podemos visualizar una página temática de la Divina Comedia, con un fragmento del Infierno de Dante en italiano y la famosa ilustración de los círculos del Infierno. A simple vista no encontramos nada funcional, solo contenido estático.
 
 <img width="1888" height="886" alt="inferno8" src="https://github.com/user-attachments/assets/18823555-2a5b-40d4-b61c-d82ae2e91286" />
 
