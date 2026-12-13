@@ -122,7 +122,7 @@ export TERM=xterm && export SHELL=bash
 stty rows 50 columns 236
 ```
 
-Aquí es donde los "demonios" se hacen más evidentes: la máquina ejecuta un script en segundo plano (a modo de tarea programada) que periódicamente nos mata la sesión y nos resetea el directorio de trabajo. Por eso en las capturas veremos una y otra vez que tecleamos "bash" o volvemos a lanzar comandos: no es un error nuestro, sino que ese script nos está botando la shell/TTY constantemente, tal como advertía el enunciado de la sala. La estrategia es simplemente insistir e ignorarlos, "ignore them and move on".
+Aquí es donde los "demonios" se hacen más evidentes: la máquina ejecuta un script en segundo plano (a modo de tarea programada) que periódicamente nos termina la sesión y nos resetea el directorio de trabajo. Por eso en las capturas veremos una y otra vez que tecleamos "bash" o volvemos a lanzar comandos: no es un error nuestro, sino que ese script nos está botando la shell/TTY constantemente, tal como advertía el enunciado de la sala. La estrategia es simplemente insistir e ignorarlos, "ignore them and move on".
 
 <img width="1876" height="877" alt="inferno21" src="https://github.com/user-attachments/assets/0047eaa2-d6c8-4d14-949c-145e5c1fb916" />
 
