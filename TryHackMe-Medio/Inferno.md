@@ -158,7 +158,7 @@ ssh dante@10.64.179.164
 
 <img width="1853" height="874" alt="inferno27" src="https://github.com/user-attachments/assets/2d987b7b-d088-481b-806a-d773b6caf2a8" />
 
-Ya como dante, los demonios siguen presentes botándonos la sesión (de ahí que tengamos que teclear "bash" repetidamente para recuperar una shell usable). Notamos además que el archivo .bash_history es un enlace simbólico a /dev/null, una técnica anti-forense para que no quede historial de comandos.
+Ya como dante, los demonios siguen presentes botándonos la sesión (de ahí que tengamos que teclear "bash" repetidamente para recuperar una shell utilizable). Notamos además que el archivo .bash_history es un enlace simbólico a /dev/null, una técnica anti-forense para que no quede historial de comandos.
 
 <img width="1853" height="874" alt="inferno28" src="https://github.com/user-attachments/assets/107eee57-3617-4b83-b2b4-c75f0dd51eb3" />
 
