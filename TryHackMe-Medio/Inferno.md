@@ -51,7 +51,7 @@ Ahora revisaremos la web del puerto 80, en la cual podemos visualizar una págin
 
 <img width="1888" height="886" alt="inferno8" src="https://github.com/user-attachments/assets/18823555-2a5b-40d4-b61c-d82ae2e91286" />
 
-Como la web no nos ofrece rutas visibles, haremos fuzzing de directorios y archivos con gobuster para descubrir contenido oculto. Sin embargo, aquí aparecen nuevamente los demonios: la máquina nos devuelve una enorme cantidad de errores "context deadline exceeded" (timeouts), producto de los puertos falsos y del comportamiento inestable del servidor, lo que hace muy difícil obtener resultados limpios.
+Como la web no nos ofrece rutas visibles, haremos fuzzing de directorios y archivos con gobuster para descubrir contenido oculto. Sin embargo, aquí aparecen nuevamente los demonios: la máquina nos devuelve una gran cantidad de errores "context deadline exceeded" (timeouts), producto de los puertos falsos y del comportamiento inestable del servidor, lo que hace muy difícil obtener resultados limpios.
 
 ```bash
 gobuster dir -u http://10.64.177.86/ -w /usr/share/seclists/Discovery/Web-Content/DirBuster-2007_directory-list-2.3-medium.txt -x php,html,txt,py,rb,log,zip,bak -t 200
