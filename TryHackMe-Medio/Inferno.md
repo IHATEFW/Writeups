@@ -18,7 +18,7 @@ Si leemos el enunciado de la sala, se nos indica que existen 2 flags en la máqu
 
 ## 🔎 ENUMERACIÓN
 
-Comenzaremos con la fase de enumeración/reconocimiento. En primera instancia, lanzaremos una traza ICMP con el comando ping a la dirección ip que nos entregaron, esto para ver si la máquina víctima está encendida, vemos que efectivamente responde. A su vez, le lanzamos un ping con la opción -R (Record Route), que nos muestra los nodos intermediarios por los que pasa el paquete tanto en la ida como en la vuelta, por eso el TTL es 62 y no 64, lo que nos indica que nos enfrentamos a una máquina Linux.
+Comenzaremos con la fase de enumeración/reconocimiento. En primera instancia, lanzaremos una traza ICMP con el comando ping a la dirección ip que nos entregaron, esto para ver si la máquina víctima está encendida, vemos que efectivamente está encendida y responde. A su vez, le lanzamos un ping con la opción -R (Record Route), que nos muestra los nodos intermediarios por los que pasa el paquete tanto en la ida como en la vuelta, por eso el TTL es 62 y no 64, lo que nos indica que nos enfrentamos a una máquina Linux.
 
 ```bash
 ping 10.64.177.86
