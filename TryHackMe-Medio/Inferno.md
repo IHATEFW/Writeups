@@ -111,7 +111,7 @@ Volvemos a Codiad y, mediante la opción "Upload Files", subimos nuestro archivo
 
 <img width="576" height="615" alt="inferno20" src="https://github.com/user-attachments/assets/9bfdf9a2-8b09-4fa4-be25-a890aff8bf71" />
 
-Nos ponemos en escucha en nuestra máquina atacante por el puerto 443 con netcat (sudo nc -nvlp 443) y, acto seguido, visitamos la url de nuestra revshell.php desde el navegador para disparar la ejecución. Recibimos la conexión y ya somos el usuario www-data. En este punto haremos el tratamiento de la TTY, para que tengamos una terminal estable, que podamos ejecutar CTRL + L y se nos limpie la pantalla, que podamos ejecutar CTRL + C y la reverse shell no se caíga, esto lo haremos con los siguientes comandos:
+Nos ponemos en escucha en nuestra máquina atacante por el puerto 443 con netcat (sudo nc -nvlp 443) y, acto seguido, visitamos la url de nuestra revshell.php desde el navegador para disparar la ejecución. Recibimos la conexión y ya somos el usuario www-data. En este punto haremos el tratamiento de la TTY, para que tengamos una terminal estable, que podamos ejecutar CTRL + L y se nos limpie la pantalla, que podamos ejecutar CTRL + C y la reverse shell no se caiga, esto lo haremos con los siguientes comandos:
 
 ```bash
 script /dev/null -c bash
