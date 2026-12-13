@@ -176,7 +176,7 @@ Copiamos la flag y la pegamos en la web de TryHackMe, que nos la valida como cor
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
 
-Ya con una shell estable como dante, lo primero que haremos para buscar un vector de escalada es revisar qué podemos ejecutar con privilegios de sudo, con el comando sudo -l. Vemos algo muy jugoso: el usuario dante puede ejecutar como root y sin contraseña (NOPASSWD) el binario /usr/bin/tee.
+Ya con una shell estable como dante, lo primero que haremos para buscar un vector de escalada es revisar qué podemos ejecutar con privilegios de sudo, con el comando sudo -l. Vemos algo muy interesante: el usuario dante puede ejecutar como root y sin contraseña (NOPASSWD) el binario /usr/bin/tee.
 
 ```bash
 sudo -l
