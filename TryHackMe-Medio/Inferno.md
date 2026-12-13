@@ -27,7 +27,7 @@ ping 10.64.177.86 -R
 
 <img width="1888" height="886" alt="inferno4" src="https://github.com/user-attachments/assets/aa5b380d-9687-4395-8f59-051081a33042" />
 
-Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima, con el siguiente comando. Una vez ejecutado, nos llevamos la primera sorpresa: aparecen decenas de puertos abiertos (1001, 11201, 4559, 17003, 1300, 27374, 2606, 17002, 1178, 194, 20011, 10082, 2605, etc.). Aquí es donde empezamos a ver a los primeros "demonios": la máquina expone puertos falsos a propósito para confundirnos y hacernos perder el tiempo enumerando servicios que no existen.
+Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima, con el siguiente comando. Una vez ejecutado, nos llevamos la primera gran sorpresa: aparecen decenas de puertos abiertos (1001, 11201, 4559, 17003, 1300, 27374, 2606, 17002, 1178, 194, 20011, 10082, 2605, etc.). Aquí es donde empezamos a ver a los primeros "demonios": la máquina expone puertos falsos a propósito para confundirnos y hacernos perder el tiempo enumerando servicios que no existen.
 
 ```bash
 sudo nmap -p- --open --min-rate 5000 -sS -vvv -n -Pn 10.64.177.86 -oN puertos
