@@ -212,7 +212,7 @@ su ihatefw
 
 <img width="1821" height="612" alt="inferno35" src="https://github.com/user-attachments/assets/e53928bf-6cac-4247-81d8-bf3a181cc951" />
 
-Finalmente, ya como root, nos dirigimos al directorio /root y leemos la última flag con cat proof.txt, que nos saluda con un "Congrats! You've rooted Inferno!".
+Finalmente, ya como root, nos dirigimos al directorio /root y leemos la última flag con cat proof.txt, que nos recibe con un "Congrats! You've rooted Inferno!".
 
 ```bash
 cd /root
