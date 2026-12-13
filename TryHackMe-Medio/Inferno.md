@@ -35,7 +35,7 @@ sudo nmap -p- --open --min-rate 5000 -sS -vvv -n -Pn 10.64.177.86 -oN puertos
 
 <img width="1888" height="886" alt="inferno5" src="https://github.com/user-attachments/assets/711314a3-5780-4b0d-9bf0-b0b054d81161" />
 
-Para separar el ruido de lo real, hacemos un escaneo más acotado y revisamos la salida. Los puertos que de verdad corresponden a servicios reales y se mantienen consistentes son el 21 (FTP), 22 (SSH), 23 (Telnet), 25 (SMTP), 80 (HTTP), 110 (POP3) y 443 (HTTPS), mientras que los puertos 139, 445 y 3389 aparecen cerrados.
+Para separar el ruido de lo real, realizamos un escaneo más acotado y revisamos la salida con calma. Los puertos que de verdad corresponden a servicios reales y se mantienen consistentes son el 21 (FTP), 22 (SSH), 23 (Telnet), 25 (SMTP), 80 (HTTP), 110 (POP3) y 443 (HTTPS), mientras que los puertos 139, 445 y 3389 aparecen cerrados.
 
 <img width="1888" height="886" alt="inferno6" src="https://github.com/user-attachments/assets/ebbada3c-8bb4-47f3-b776-f895ebeea25c" />
 
