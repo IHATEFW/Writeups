@@ -24,7 +24,7 @@ nmap -p- --open --min-rate 5000 -sS -vvv -n -Pn -oN puertos 10.64.178.30
 
 <img width="1871" height="617" alt="publi4" src="https://github.com/user-attachments/assets/85023391-e10a-4dc0-8ccc-f58bc4faf744" />
 
-Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herramienta nmap, pero esta vez, indicándole que nos arroje un conjunto básico de scripts de reconocimiento, a su vez, que nos enumere la versión de dichos servicios, esto de la siguiente manera, una vez ejecutado, podemos visualizar que el puerto 22 corre OpenSSH 8.2p1 Ubuntu y el puerto 80 un Apache httpd 2.4.41 (Ubuntu), cuyo http-title indica "Publisher's Pulse: SPIP Insights & Tips".
+Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herramienta nmap, pero esta vez, indicándole que nos arroje un conjunto básico de scripts de reconocimiento, a su vez, que nos enumere la versión de dichos servicios, esto de la siguiente manera, una vez ejecutado, podemos visualizar que el puerto 22 corre OpenSSH 8.2p1 Ubuntu y el puerto 80 un Apache httpd 2.4.41 (Ubuntu), cuyo http-title indica "Publisher's Pulse: SPIP Insights & Tips"
 
 ```bash
 nmap -p22,80 -sCV -vvv -oN recon 10.64.178.30
