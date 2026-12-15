@@ -1,3 +1,4 @@
+La máquina NerdHerd de la plataforma TryHackMe.com es una máquina de dificultad "Media", basada en la serie Chuck, que nos enseña a encadenar varias pistas de enumeración: partimos de un FTP anónimo y de un mensaje escondido en un servidor web para recuperar un nombre de propietario oculto en los metadatos de una imagen, lo desciframos con un cifrado de Vigenère para obtener la contraseña de SMB del usuario chuck, accedemos a un recurso compartido clasificado que nos revela un directorio oculto en la web con las credenciales SSH, y finalmente abusamos de un kernel desactualizado (CVE-2017-16995) para escalar a root.
 
 # NERDHERD
 
