@@ -92,11 +92,19 @@ Nos vamos al navegador y accedemos a http://IP:1337/this1sn0tadirect0ry/, donde 
 
 <img width="1414" height="453" alt="nerd22" src="https://github.com/user-attachments/assets/cb67a3eb-b394-47d6-9345-2cef8556b938" />
 
+Abrimos el creds.txt y por fin se acaban los juegos: nos entrega directamente las credenciales SSH del usuario chuck, con la contraseña th1s41ntmypa5s.
+
 <img width="1414" height="453" alt="nerd23" src="https://github.com/user-attachments/assets/9084704a-05c4-486e-a598-8018996d8918" />
+
+Con esas credenciales nos logueamos por SSH como chuck, ¡y conseguimos acceso a la máquina víctima! Confirmamos con un whoami que efectivamente somos el usuario chuck.
 
 <img width="1206" height="683" alt="nerd24" src="https://github.com/user-attachments/assets/37bd6a9d-393d-4ad2-bbd0-49120e16c3b0" />
 
+Ya dentro, listamos el home del usuario chuck y encontramos el archivo user.txt. Lo leemos y obtenemos nuestra primera flag: THM{7fc91d70e22e9b70f98aaf19f9a1c3ca710661be}.
+
 <img width="1090" height="895" alt="nerd25" src="https://github.com/user-attachments/assets/4212c8d6-99bd-4447-af30-7f43dc3675a0" />
+
+Copiamos la flag y la pegamos en la web de TryHackMe, dándonos como válida la User Flag.
 
 <img width="1837" height="895" alt="nerd26" src="https://github.com/user-attachments/assets/1a566fd5-3749-4ad0-aa4b-d7e728d55229" />
 
