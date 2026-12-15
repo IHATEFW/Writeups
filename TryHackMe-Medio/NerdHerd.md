@@ -122,9 +122,15 @@ Nos descargamos el exploit a nuestro directorio de trabajo con searchsploit -m 4
 
 <img width="1891" height="905" alt="nerd29" src="https://github.com/user-attachments/assets/42e577f5-54a4-481d-8af7-18d2de4e9c29" />
 
+Copiamos el exploit 45010.c al directorio /tmp y levantamos un servidor web con python3 por el puerto 8000 para poder transferirlo a la máquina víctima.
+
 <img width="1295" height="320" alt="nerd30" src="https://github.com/user-attachments/assets/5c007b5f-530e-4bf1-8e48-078923a6b0c4" />
 
+En la máquina víctima nos movemos a /tmp y, con el comando wget apuntando a nuestra ip y puerto, nos traemos el archivo 45010.c. Luego le damos permisos de ejecución con chmod 777.
+
 <img width="1871" height="776" alt="nerd31" src="https://github.com/user-attachments/assets/1c1efefe-13e4-4a8b-8c53-688dc29a0374" />
+
+Compilamos el código C directamente en la víctima con gcc 45010.c -o 45010 y ejecutamos el binario resultante con ./45010. El exploit hace su magia (crea el mapa de eBPF, cuela el backdoor pasando el verificador, parchea la estructura de credenciales) y nos lanza una shell. Hacemos un whoami y ¡ya somos root!
 
 <img width="1886" height="899" alt="nerd32" src="https://github.com/user-attachments/assets/83821e66-1ca8-44c4-a7c7-908108947e12" />
 
