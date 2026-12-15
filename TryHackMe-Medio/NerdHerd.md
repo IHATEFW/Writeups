@@ -47,6 +47,24 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 <img width="1876" height="898" alt="nerd20" src="https://github.com/user-attachments/assets/bbff5b7f-5be4-4819-8b08-ead2352b3d49" />
 
+<img width="1876" height="898" alt="nerd21" src="https://github.com/user-attachments/assets/26c29e64-0f7b-48d3-ba68-0b58a1088983" />
+
+<img width="1414" height="453" alt="nerd22" src="https://github.com/user-attachments/assets/cb67a3eb-b394-47d6-9345-2cef8556b938" />
+
+<img width="1414" height="453" alt="nerd23" src="https://github.com/user-attachments/assets/9084704a-05c4-486e-a598-8018996d8918" />
+
+<img width="1206" height="683" alt="nerd24" src="https://github.com/user-attachments/assets/37bd6a9d-393d-4ad2-bbd0-49120e16c3b0" />
+
+<img width="1090" height="895" alt="nerd25" src="https://github.com/user-attachments/assets/4212c8d6-99bd-4447-af30-7f43dc3675a0" />
+
+<img width="1837" height="895" alt="nerd26" src="https://github.com/user-attachments/assets/1a566fd5-3749-4ad0-aa4b-d7e728d55229" />
+
+<img width="1184" height="373" alt="nerd27" src="https://github.com/user-attachments/assets/13388e7e-d651-4b9f-b697-632ea32d54dc" />
+
+<img width="1870" height="856" alt="nerd28" src="https://github.com/user-attachments/assets/64a2def9-6c4c-46a4-af09-8fab014e62ea" />
+
+<img width="1891" height="905" alt="nerd29" src="https://github.com/user-attachments/assets/42e577f5-54a4-481d-8af7-18d2de4e9c29" />
+
 ## 💣 EXPLOTACIÓN
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
