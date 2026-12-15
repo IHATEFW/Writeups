@@ -138,7 +138,7 @@ Ya como root, vamos a buscar la flag final. Probamos lo obvio, un cat /root/root
 
 <img width="1886" height="899" alt="nerd33" src="https://github.com/user-attachments/assets/b16219e9-e67f-46e2-a890-ab62c405cbff" />
 
-No hay problema, buscamos el archivo por todo el sistema con find / -iname "*root.txt" 2>/dev/null y vemos que, además del troll en /root/root.txt, existe uno en /opt/.root.txt. Lo leemos y obtenemos la flag real de root: THM{5c5b7f0a81ac1c00732803adcee4a473cf1be693}.
+No hay problema, buscamos el archivo por todo el sistema con find / -iname "*root.txt" 2>/dev/null y vemos que, además del troll en /root/root.txt, existe uno en /opt/.root.txt. Lo leemos y obtenemos la flag real de root: THM{5c5b7f0a81ac1c00732803adcee4a473cf1be693}
 
 <img width="1886" height="899" alt="nerd34" src="https://github.com/user-attachments/assets/2e19fc7c-a4d9-485e-bbdb-94ddceaacd83" />
 
