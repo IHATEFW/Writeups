@@ -44,11 +44,19 @@ Mientras tanto, aprovechamos el FTP que detectamos con login anónimo. Nos conec
 
 <img width="1906" height="893" alt="nerd10" src="https://github.com/user-attachments/assets/58da041d-f749-43fc-9adc-4627fb159288" />
 
+Pero no nos quedamos solo con lo que se ve a simple vista, listamos de nuevo pero mostrando los archivos ocultos con ls -tlra, y aparece un directorio oculto llamado .jokesonyou. Entramos en él y encontramos un archivo hellon3rd.txt que también nos descargamos.
+
 <img width="1905" height="685" alt="nerd11" src="https://github.com/user-attachments/assets/e650995e-2d7d-4590-a4a6-1cfbe0911c38" />
+
+Leemos el contenido de hellon3rd.txt y nos deja una pista bastante sugerente: "all you need is in the leet", lo que parece apuntar al puerto 1337 ("leet"). Acto seguido, le pasamos exiftool a la imagen youfoundme.png para revisar sus metadatos, ya que las imágenes suelen esconder información interesante en ellos.
 
 <img width="1876" height="898" alt="nerd12" src="https://github.com/user-attachments/assets/15476b68-664c-4558-972c-59225242388d" />
 
+Revisando con calma la salida de exiftool, encontramos un campo muy sospechoso: Owner Name con el valor fijbxslz. Eso no parece una palabra normal, sino una cadena cifrada, así que nos la copiamos para intentar descifrarla.
+
 <img width="1876" height="898" alt="nerd13" src="https://github.com/user-attachments/assets/a4ef5030-754d-407f-acf6-18989f3be0ef" />
+
+Nos llevamos esa cadena a CyberChef para probar distintos descifrados. Como no sabemos aún la clave, probamos un Vigenère Decode pero sin key no nos entrega nada útil, por lo que necesitamos encontrar la clave en alguna parte de la máquina.
 
 <img width="1876" height="898" alt="nerd14" src="https://github.com/user-attachments/assets/23d77b92-e057-4f9b-9baa-76e4c4b289c6" />
 
