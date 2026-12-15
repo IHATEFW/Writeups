@@ -148,8 +148,14 @@ Copiamos la flag de root y la pegamos en la web de TryHackMe, dándonos como vá
 
 ## 🎁 FLAG BONUS
 
+La máquina tiene además una tercera flag de bonus. Ya que somos root, un buen lugar donde husmear es el historial de comandos del administrador. Nos vamos a /root y leemos el archivo .bash_history para ver todo lo que hizo el autor al montar la máquina.
+
 <img width="1886" height="899" alt="nerd36" src="https://github.com/user-attachments/assets/dcabf4e3-ceb3-4e8b-8417-644aaa25697f" />
 
+Revisando el historial, entre los comandos con los que se preparó la imagen youfoundme.png (el mismo PNG del FTP), se asomó la flag de bonus: THM{a975c295ddeab5b1a5323df92f61c4cc9fc88207}. La copiamos y la pegamos en la web de TryHackMe para validar la Bonus Flag.
+
 <img width="1886" height="899" alt="nerd37" src="https://github.com/user-attachments/assets/e5e99a35-6435-416a-b2f3-19ce71cced84" />
+
+Con las tres flags validadas (User, Root y Bonus), la plataforma nos felicita con el mensaje "Great work IHATEFW! Room completed!" y listo, máquina NerdHerd completada . .
 
 <img width="1886" height="899" alt="nerd38" src="https://github.com/user-attachments/assets/9e0c6a53-3c92-45d0-abbb-c5e623f9366c" />
