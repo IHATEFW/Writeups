@@ -32,9 +32,15 @@ Siguiendo con el resultado del mismo escaneo, vemos que los puertos 139 y 445 co
 
 ## 💣 EXPLOTACIÓN
 
+Partiremos revisando la web que corre en el puerto 1337, al cargarla nos recibe la página por defecto de Apache2, pero inmediatamente salta un pop-up de JavaScript con el mensaje "HACKED by 0xpr0N3rd", dándonos a entender que alguien estuvo jugando por aquí antes que nosotros.
+
 <img width="1906" height="893" alt="nerd8" src="https://github.com/user-attachments/assets/1f489a4d-66dc-4f55-822c-ac989f4f1612" />
 
+Al darle OK aparece un segundo pop-up que nos dice "Just kidding silly.. I left something in here for you to find", o sea que hay algo escondido para que lo encontremos. Tomamos nota y seguiremos tirando del hilo más adelante revisando el código fuente de la página.
+
 <img width="1906" height="893" alt="nerd9" src="https://github.com/user-attachments/assets/33c177bb-c819-4734-aefe-aa51fd14d530" />
+
+Mientras tanto, aprovechamos el FTP que detectamos con login anónimo. Nos conectamos con el usuario anonymous (sin contraseña), listamos el contenido y dentro del directorio pub encontramos un archivo llamado youfoundme.png, el cual nos descargamos con el comando get para analizarlo en nuestra máquina.
 
 <img width="1906" height="893" alt="nerd10" src="https://github.com/user-attachments/assets/58da041d-f749-43fc-9adc-4627fb159288" />
 
