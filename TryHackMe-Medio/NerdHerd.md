@@ -110,9 +110,15 @@ Copiamos la flag y la pegamos en la web de TryHackMe, dándonos como válida la 
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
 
+Ya como chuck, empezamos a enumerar el sistema para buscar un vector de escalada. Con lsb_release -a y uname -a vemos que estamos ante un Ubuntu 16.04.1 LTS con un kernel 4.4.0-31-generic, una versión bastante antigua y conocida por tener varios exploits de escalada local.
+
 <img width="1184" height="373" alt="nerd27" src="https://github.com/user-attachments/assets/13388e7e-d651-4b9f-b697-632ea32d54dc" />
 
+Desde nuestra máquina atacante usamos searchsploit para buscar exploits conocidos para Ubuntu 16.04, y nos aparece un buen listado de escaladas de privilegios locales a nivel de kernel. Entre ellas nos llama la atención la ruta linux/local/45010.c.
+
 <img width="1870" height="856" alt="nerd28" src="https://github.com/user-attachments/assets/64a2def9-6c4c-46a4-af09-8fab014e62ea" />
+
+Nos descargamos el exploit a nuestro directorio de trabajo con searchsploit -m 45010.c. Este exploit corresponde a la CVE-2017-16995, una escalada de privilegios local que abusa del verificador de eBPF del kernel de Linux y está marcado como Verified: True.
 
 <img width="1891" height="905" alt="nerd29" src="https://github.com/user-attachments/assets/42e577f5-54a4-481d-8af7-18d2de4e9c29" />
 
