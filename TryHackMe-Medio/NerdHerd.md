@@ -14,11 +14,19 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 ## 🔎 ENUMERACIÓN
 
+Comenzaremos con la fase de enumeración/reconocimiento, en primera instancia, lanzaremos una traza ICMP con el comando ping a la dirección ip que nos entregaron, esto para ver si la máquina víctima está encendida, vemos que efectivamente está encendida, a su vez le lanzamos un ping con la opción -R que nos indica que estamos pasando por nodos intermediarios tanto en la ida como en la vuelta, por eso el TTL es 62 y no 64 que indica que nos enfrentamos a una máquina linux.
+
 <img width="1841" height="890" alt="nerd4" src="https://github.com/user-attachments/assets/d3fef1be-dc7a-454e-86bf-8a60630425b4" />
+
+Realizaremos un escaneo de puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima, le indicamos que vaya por todo el rango de puertos a una tasa mínima de 5000 paquetes por segundo, una vez ejecutado, podemos darnos cuenta que existen los puertos abiertos 21, 22, 139, 445 y 1337, correspondientes a los servicios FTP, SSH, NetBIOS/SMB y un HTTP en un puerto no estándar.
 
 <img width="1886" height="593" alt="nerd5" src="https://github.com/user-attachments/assets/1607593f-559a-44cf-ab30-c1da8481a445" />
 
+Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herramienta nmap, pero esta vez, indicándole que nos arroje un conjunto básico de scripts de reconocimiento, a su vez, que nos enumere la versión de dichos servicios, lo primero interesante que salta a la vista es que el FTP (vsftpd 3.0.3) permite el login anónimo (Anonymous FTP login allowed) y que existe un directorio pub, algo que sin duda tendremos que revisar más adelante.
+
 <img width="1906" height="893" alt="nerd6" src="https://github.com/user-attachments/assets/3dd1a28e-2e4a-48b1-a492-deedb68a7459" />
+
+Siguiendo con el resultado del mismo escaneo, vemos que los puertos 139 y 445 corresponden a un Samba smbd (workgroup WORKGROUP) y que el puerto 1337 está corriendo un Apache httpd 2.4.18 sobre Ubuntu, el típico "It works!". El script smb-os-discovery nos confirma que el nombre del equipo es nerdherd. Ya con este panorama tenemos bastantes frentes abiertos por donde empezar.
 
 <img width="1906" height="893" alt="nerd7" src="https://github.com/user-attachments/assets/582551b1-3f14-47e2-9526-e0f8ff911245" />
 
