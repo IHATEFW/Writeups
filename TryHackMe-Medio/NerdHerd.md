@@ -76,11 +76,19 @@ Antes de usar esa contraseña, enumeramos el servicio Samba con la herramienta e
 
 <img width="1876" height="898" alt="nerd18" src="https://github.com/user-attachments/assets/5f2f47bd-7f0e-403a-8910-74b9dadfbc20" />
 
+De la salida de enum4linux sacamos dos cosas valiosas: existe un usuario válido llamado chuck (ChuckBartowski) y, en la enumeración de recursos compartidos, además de los típicos print$ e IPC$, aparece un share muy interesante llamado nerdherd_classified. Ese nombre "clasificado" es justo donde apuntaremos.
+
 <img width="1876" height="898" alt="nerd19" src="https://github.com/user-attachments/assets/1fac3097-2e8a-4f57-87a0-a399e60ef349" />
+
+Con el usuario chuck y la contraseña easypass que desciframos antes, nos conectamos al recurso compartido nerdherd_classified usando smbclient. Las credenciales funcionan y, al listar el contenido, encontramos un archivo llamado secr3t.txt que nos descargamos con get.
 
 <img width="1876" height="898" alt="nerd20" src="https://github.com/user-attachments/assets/bbff5b7f-5be4-4819-8b08-ead2352b3d49" />
 
+Leemos secr3t.txt y nos da la siguiente pista, firmada otra vez por 0xpr0N3rd: nos dice que revisemos la ruta "/this1sn0tadirect0ry". Claramente es un directorio oculto que debemos probar en el servidor web.
+
 <img width="1876" height="898" alt="nerd21" src="https://github.com/user-attachments/assets/26c29e64-0f7b-48d3-ba68-0b58a1088983" />
+
+Nos vamos al navegador y accedemos a http://IP:1337/this1sn0tadirect0ry/, donde efectivamente se nos despliega un listado de directorio (Index of) que contiene un archivo creds.txt.
 
 <img width="1414" height="453" alt="nerd22" src="https://github.com/user-attachments/assets/cb67a3eb-b394-47d6-9345-2cef8556b938" />
 
