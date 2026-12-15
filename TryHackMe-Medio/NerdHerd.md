@@ -60,11 +60,19 @@ Nos llevamos esa cadena a CyberChef para probar distintos descifrados. Como no s
 
 <img width="1876" height="898" alt="nerd14" src="https://github.com/user-attachments/assets/23d77b92-e057-4f9b-9baa-76e4c4b289c6" />
 
+Recordando la pista del "leet", volvemos a la web del puerto 1337 y revisamos el código fuente / bajamos hasta el final de la página, donde aparece un texto que dice "Maybe the answer is in here" con un enlace (here) que nos lleva a un recurso externo.
+
 <img width="1876" height="898" alt="nerd15" src="https://github.com/user-attachments/assets/5124346e-2ca5-472b-8a4e-0a62ce437e85" />
+
+Ese enlace nos lleva a un video de YouTube de la canción "Surfin' Bird" de The Trashmen, y en el propio título se recalca la frase "Bird is the Word". Esa frase tan repetida es justamente la clave que necesitábamos para el cifrado de Vigenère.
 
 <img width="1876" height="898" alt="nerd16" src="https://github.com/user-attachments/assets/226204cf-4afd-40f2-bc8f-f0b48957d06a" />
 
+Volvemos a CyberChef y, con la cadena fijbxslz como input y la clave BirdistheWord en el Vigenère Decode, obtenemos como resultado la palabra "easypass". Este parece ser una contraseña, y por el contexto (usuarios de SMB) la guardamos para intentar autenticarnos en los recursos compartidos de Samba.
+
 <img width="1876" height="898" alt="nerd17" src="https://github.com/user-attachments/assets/8d0a5b9f-7c91-4b66-a44a-b2c078469d54" />
+
+Antes de usar esa contraseña, enumeramos el servicio Samba con la herramienta enum4linux, que nos automatiza la obtención de usuarios, grupos y recursos compartidos del equipo.
 
 <img width="1876" height="898" alt="nerd18" src="https://github.com/user-attachments/assets/5f2f47bd-7f0e-403a-8910-74b9dadfbc20" />
 
