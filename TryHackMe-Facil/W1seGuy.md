@@ -24,6 +24,12 @@ nmap -p- --open --min-rate 5000 -sS -vvv -n -Pn -oN puertos 10.65.191.249
 
 <img width="1893" height="575" alt="wise4" src="https://github.com/user-attachments/assets/a4832250-bc1a-48d5-a7d6-92141009860a" />
 
+Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herramienta nmap, pero esta vez, indicándole que nos arroje un conjunto básico de scripts de reconocimiento, a su vez, que nos enumere la versión de dichos servicios, en el puerto 22 vemos OpenSSH 8.2p1 Ubuntu 4ubuntu0.13, nada fuera de lo común, pero lo interesante está en el puerto 1337, en el apartado fingerprint-strings vemos que el servicio nos responde con el mensaje "This XOR encoded text has flag 1: ..." y luego nos pregunta "What is the encryption key?".
+
+```bash
+nmap -p22,1337 -sCV -vvv -oN recon 10.65.191.249
+```
+
 <img width="1908" height="901" alt="wise5" src="https://github.com/user-attachments/assets/fb10c402-51cd-463e-ba1c-5211e44a5045" />
 
 <img width="1327" height="267" alt="wise6" src="https://github.com/user-attachments/assets/8178ab56-750d-4177-b218-20b68b9b3722" />
