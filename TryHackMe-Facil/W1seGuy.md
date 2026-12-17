@@ -44,6 +44,8 @@ nc -nv 10.65.174.106 1337
 
 Antes de seguir, entendamos un poco cómo funciona XOR, si tenemos un texto plano (P) y una clave (K), el texto cifrado se obtiene como C = P ⊕ K, y para descifrar se aplica lo mismo, P = C ⊕ K, pero aquí viene lo interesante, XOR también funciona al revés, es decir, K = P ⊕ C, por lo tanto, si conocemos una parte del texto plano y tenemos su texto cifrado, podemos recuperar esa parte de la clave.
 
+A esto se le llama ataque de texto plano conocido (known-plaintext attack), y en este caso lo tenemos muy fácil, ya que sabemos que todas las flags de TryHackMe tienen el formato THM{...}, y revisando el código fuente que nos entrega la sala, vemos que la clave es de solo 5 caracteres y se repite a lo largo de todo el texto, así que conocemos 4 de los 5 caracteres del inicio con THM{ y el último con }.
+
 <img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
 
 <img width="1882" height="875" alt="wise9" src="https://github.com/user-attachments/assets/4c0e3393-77f2-4f86-97ab-473c6d13f091" />
