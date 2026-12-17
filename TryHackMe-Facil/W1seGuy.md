@@ -32,6 +32,12 @@ nmap -p22,1337 -sCV -vvv -oN recon 10.65.191.249
 
 <img width="1908" height="901" alt="wise5" src="https://github.com/user-attachments/assets/fb10c402-51cd-463e-ba1c-5211e44a5045" />
 
+Ahora nos conectaremos al puerto 1337 con la herramienta netcat para interactuar directamente con el servicio, nos entrega la primera flag cifrada con XOR en formato hexadecimal y se queda esperando a que le ingresemos la clave de cifrado.
+
+```bash
+nc -nv 10.65.174.106 1337
+```
+
 <img width="1327" height="267" alt="wise6" src="https://github.com/user-attachments/assets/8178ab56-750d-4177-b218-20b68b9b3722" />
 
 <img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
