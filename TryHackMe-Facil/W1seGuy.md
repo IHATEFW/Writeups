@@ -48,6 +48,8 @@ A esto se le llama ataque de texto plano conocido (known-plaintext attack), y en
 
 Nos vamos a CyberChef y armamos la receta From Hex + XOR, pegamos el texto cifrado en el Input y como clave le ponemos THM{} (5 caracteres, igual que la clave real), en el Output los primeros 4 caracteres son KJYZ, que corresponden a los primeros 4 caracteres de la clave, y el último carácter es h, esto pasa porque el texto cifrado tiene 40 bytes, que es múltiplo de 5, así que el último byte (la llave de cierre }) queda cifrado justo con el quinto carácter de la clave, por lo tanto, ya tenemos la clave completa: KJYZh.
 
+<img width="1882" height="875" alt="wise7" src="https://github.com/user-attachments/assets/9b6efae0-d9ee-4f12-8ea8-458f05df03f7" />
+
 Cambiamos la clave en la receta por KJYZh y ¡tenemos la primera flag en texto claro!
 
 <img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
@@ -80,9 +82,6 @@ La copiamos y la pegamos en la web de TryHackMe.
 Y listo, máquina hackeada . .
 
 <img width="1836" height="865" alt="wise12" src="https://github.com/user-attachments/assets/c78428b9-5ef8-4ff0-bc1f-5c02cd040444" />
-
-<img width="1882" height="875" alt="wise7" src="https://github.com/user-attachments/assets/9b6efae0-d9ee-4f12-8ea8-458f05df03f7" />
-
 ## 🛡️ MITIGACIÓN
 
 XOR con una clave corta que se repite no es cifrado seguro, basta con conocer unos pocos caracteres del texto plano (como el formato THM{...}) para recuperar la clave completa. Para proteger información de verdad se deben utilizar algoritmos estándar y probados como AES-GCM o ChaCha20-Poly1305, con claves generadas de forma segura, y nunca implementar un cifrado propio. Además, no es buena idea exponer un servicio que entregue información sensible sin ningún tipo de autenticación.
