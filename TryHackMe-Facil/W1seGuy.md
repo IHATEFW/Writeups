@@ -40,6 +40,8 @@ nc -nv 10.65.174.106 1337
 
 <img width="1327" height="267" alt="wise6" src="https://github.com/user-attachments/assets/8178ab56-750d-4177-b218-20b68b9b3722" />
 
+## 💣 EXPLOTACIÓN
+
 <img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
 
 <img width="1882" height="875" alt="wise9" src="https://github.com/user-attachments/assets/4c0e3393-77f2-4f86-97ab-473c6d13f091" />
@@ -49,7 +51,5 @@ nc -nv 10.65.174.106 1337
 <img width="1791" height="831" alt="wise11" src="https://github.com/user-attachments/assets/eb994c3c-67aa-4c9d-860e-94d6edc37ba4" />
 
 <img width="1836" height="865" alt="wise12" src="https://github.com/user-attachments/assets/c78428b9-5ef8-4ff0-bc1f-5c02cd040444" />
-
-## 💣 EXPLOTACIÓN
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
