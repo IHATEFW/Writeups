@@ -1,3 +1,4 @@
+La máquina W1seGuy de la plataforma TryHackMe.com es una máquina de dificultad "Fácil", que nos enseña los fundamentos del cifrado XOR y por qué es inseguro utilizar una clave corta que se repite, el servicio del puerto 1337 nos entrega la primera flag cifrada con XOR y nos pide la clave, como sabemos que toda flag de TryHackMe comienza con THM{ y termina con }, realizamos un ataque de texto plano conocido (known-plaintext attack) con CyberChef para recuperar la clave completa, descifrar la primera flag y, entregándole dicha clave al servicio, obtener la segunda flag . .
 
 # W1SEGUY
 
