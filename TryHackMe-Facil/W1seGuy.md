@@ -81,4 +81,4 @@ Y listo, máquina hackeada . .
 
 <img width="1836" height="865" alt="wise12" src="https://github.com/user-attachments/assets/c78428b9-5ef8-4ff0-bc1f-5c02cd040444" />
 
-## 🔑 ESCALADA DE PRIVILEGIOS
+## 🛡️ MITIGACIÓN
