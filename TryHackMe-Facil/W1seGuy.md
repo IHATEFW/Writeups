@@ -46,6 +46,8 @@ Antes de seguir, entendamos un poco cómo funciona XOR, si tenemos un texto plan
 
 A esto se le llama ataque de texto plano conocido (known-plaintext attack), y en este caso lo tenemos muy fácil, ya que sabemos que todas las flags de TryHackMe tienen el formato THM{...}, y revisando el código fuente que nos entrega la sala, vemos que la clave es de solo 5 caracteres y se repite a lo largo de todo el texto, así que conocemos 4 de los 5 caracteres del inicio con THM{ y el último con }.
 
+Nos vamos a CyberChef y armamos la receta From Hex + XOR, pegamos el texto cifrado en el Input y como clave le ponemos THM{} (5 caracteres, igual que la clave real), en el Output los primeros 4 caracteres son KJYZ, que corresponden a los primeros 4 caracteres de la clave, y el último carácter es h, esto pasa porque el texto cifrado tiene 40 bytes, que es múltiplo de 5, así que el último byte (la llave de cierre }) queda cifrado justo con el quinto carácter de la clave, por lo tanto, ya tenemos la clave completa: KJYZh.
+
 <img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
 
 <img width="1882" height="875" alt="wise9" src="https://github.com/user-attachments/assets/4c0e3393-77f2-4f86-97ab-473c6d13f091" />
