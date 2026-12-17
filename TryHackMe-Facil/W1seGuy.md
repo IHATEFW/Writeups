@@ -56,6 +56,8 @@ La copiamos y la pegamos en la web de TryHackMe.
 
 <img width="1882" height="875" alt="wise9" src="https://github.com/user-attachments/assets/4c0e3393-77f2-4f86-97ab-473c6d13f091" />
 
+Volvemos a la conexión de netcat que habíamos dejado abierta, le ingresamos la clave KJYZh y ¡el servicio nos entrega la segunda flag!
+
 <img width="1324" height="292" alt="wise10" src="https://github.com/user-attachments/assets/142f7d5a-37e7-49ec-b06d-446f07c3a5c0" />
 
 <img width="1791" height="831" alt="wise11" src="https://github.com/user-attachments/assets/eb994c3c-67aa-4c9d-860e-94d6edc37ba4" />
