@@ -24,7 +24,7 @@ nmap -p- --open --min-rate 5000 -sS -vvv -n -Pn -oN puertos 10.65.191.249
 
 <img width="1893" height="575" alt="wise4" src="https://github.com/user-attachments/assets/a4832250-bc1a-48d5-a7d6-92141009860a" />
 
-Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herramienta nmap, pero esta vez, indicándole que nos arroje un conjunto básico de scripts de reconocimiento, a su vez, que nos enumere la versión de dichos servicios, en el puerto 22 vemos OpenSSH 8.2p1 Ubuntu 4ubuntu0.13, nada fuera de lo común, pero lo interesante está en el puerto 1337, en el apartado fingerprint-strings vemos que el servicio nos responde con el mensaje "This XOR encoded text has flag 1: ..." y luego nos pregunta "What is the encryption key?".
+Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herramienta nmap, pero esta vez, indicándole que nos arroje un conjunto básico de scripts de reconocimiento, a su vez, que nos enumere la versión de dichos servicios, en el puerto 22 vemos OpenSSH 8.2p1 Ubuntu 4ubuntu0.13, nada fuera de lo común, pero lo interesante está en el puerto 1337, en el apartado fingerprint-strings vemos que el servicio nos responde con el mensaje "This XOR encoded text has flag 1: ..." y luego nos pregunta "What is the encryption key?". Como nmap le envía distintas sondas al servicio, vemos varias respuestas y en cada una el texto cifrado es diferente, esto nos indica que la clave se genera de forma aleatoria en cada conexión, además, en una de ellas nos responde "No way you got it! Here is your flag THM{Try_Again} :)", que obviamente es un troll, no caigamos en eso jaja.
 
 ```bash
 nmap -p22,1337 -sCV -vvv -oN recon 10.65.191.249
