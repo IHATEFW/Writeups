@@ -82,3 +82,5 @@ Y listo, máquina hackeada . .
 <img width="1836" height="865" alt="wise12" src="https://github.com/user-attachments/assets/c78428b9-5ef8-4ff0-bc1f-5c02cd040444" />
 
 ## 🛡️ MITIGACIÓN
+
+XOR con una clave corta que se repite no es cifrado seguro, basta con conocer unos pocos caracteres del texto plano (como el formato THM{...}) para recuperar la clave completa. Para proteger información de verdad se deben utilizar algoritmos estándar y probados como AES-GCM o ChaCha20-Poly1305, con claves generadas de forma segura, y nunca implementar un cifrado propio. Además, no es buena idea exponer un servicio que entregue información sensible sin ningún tipo de autenticación.
