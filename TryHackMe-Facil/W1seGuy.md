@@ -52,6 +52,8 @@ Cambiamos la clave en la receta por KJYZh y ¡tenemos la primera flag en texto c
 
 <img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
 
+La copiamos y la pegamos en la web de TryHackMe.
+
 <img width="1882" height="875" alt="wise9" src="https://github.com/user-attachments/assets/4c0e3393-77f2-4f86-97ab-473c6d13f091" />
 
 <img width="1324" height="292" alt="wise10" src="https://github.com/user-attachments/assets/142f7d5a-37e7-49ec-b06d-446f07c3a5c0" />
