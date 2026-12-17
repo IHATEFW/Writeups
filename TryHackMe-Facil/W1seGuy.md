@@ -60,6 +60,8 @@ Volvemos a la conexión de netcat que habíamos dejado abierta, le ingresamos la
 
 <img width="1324" height="292" alt="wise10" src="https://github.com/user-attachments/assets/142f7d5a-37e7-49ec-b06d-446f07c3a5c0" />
 
+La copiamos y la pegamos en la web de TryHackMe.
+
 <img width="1791" height="831" alt="wise11" src="https://github.com/user-attachments/assets/eb994c3c-67aa-4c9d-860e-94d6edc37ba4" />
 
 <img width="1836" height="865" alt="wise12" src="https://github.com/user-attachments/assets/c78428b9-5ef8-4ff0-bc1f-5c02cd040444" />
