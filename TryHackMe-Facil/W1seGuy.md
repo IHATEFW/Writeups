@@ -18,6 +18,10 @@ Comenzaremos con la fase de enumeración/reconocimiento, en primera instancia, l
 
 Realizaremos un escaneo de puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima, una vez ejecutado, podemos darnos cuenta que existen los puertos abiertos 22 y 1337, el primero corresponde al servicio SSH, pero el segundo es un servicio que nmap no logra identificar y lo marca como "waste", esto ya nos llama la atención.
 
+```bash
+nmap -p- --open --min-rate 5000 -sS -vvv -n -Pn -oN puertos 10.65.191.249
+```
+
 <img width="1893" height="575" alt="wise4" src="https://github.com/user-attachments/assets/a4832250-bc1a-48d5-a7d6-92141009860a" />
 
 <img width="1908" height="901" alt="wise5" src="https://github.com/user-attachments/assets/fb10c402-51cd-463e-ba1c-5211e44a5045" />
