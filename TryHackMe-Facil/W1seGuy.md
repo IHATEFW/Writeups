@@ -50,6 +50,8 @@ Nos vamos a CyberChef y armamos la receta From Hex + XOR, pegamos el texto cifra
 
 Cambiamos la clave en la receta por KJYZh y ¡tenemos la primera flag en texto claro!
 
+<img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
+
 Si prefieren hacerlo desde la terminal sin CyberChef, también se puede con un pequeño script en python, solo tienen que reemplazar el texto cifrado por el que les entregue su conexión:
 
 ```python
@@ -62,8 +64,6 @@ clave += bytes([cifrado[-1] ^ ord("}")])
 print("Clave:", clave.decode())
 print("Flag 1:", bytes(b ^ clave[i % 5] for i, b in enumerate(cifrado)).decode())
 ```
-
-<img width="1882" height="875" alt="wise8" src="https://github.com/user-attachments/assets/7857e589-8474-49a4-b322-4c7d11e4ab07" />
 
 La copiamos y la pegamos en la web de TryHackMe.
 
