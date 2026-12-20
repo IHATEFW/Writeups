@@ -100,3 +100,11 @@ gcc -w -fPIC -shared -o shell.so shell.c
 ```
 
 <img width="1857" height="850" alt="mind17" src="https://github.com/user-attachments/assets/4f1ae6d8-4180-420e-982a-08c755f99157" />
+
+Para transferir nuestro engine a la máquina víctima, levantamos un servidor web con python3 por el puerto 8000 en nuestra máquina atacante.
+
+<img width="1856" height="265" alt="mind18" src="https://github.com/user-attachments/assets/4bf9bd2f-f3e8-41c2-bd91-061df2f720e4" />
+
+Desde la máquina víctima, situándonos en el directorio /tmp, descargamos el archivo shell.so con la herramienta wget.
+
+<img width="1849" height="665" alt="mind19" src="https://github.com/user-attachments/assets/89cea668-a5e9-4c1e-b1e9-ef7f64d07f58" />
