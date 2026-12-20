@@ -27,3 +27,7 @@ Seguiremos enumerando con nmap, pero esta vez indicándole que nos lance un conj
 Revisamos la web del puerto 80 en el navegador y nos encontramos con una curiosa aplicación: un intérprete online del esotérico lenguaje de programación Brainfuck. La propia web bromea con que "a veces la gente tiene malas ideas... y a veces esas malas ideas se convierten en una máquina CTF". Nos ofrece dos ejemplos ya escritos (un "Hello, World" y una secuencia de Fibonacci) y, lo más interesante, un cuadro de texto "Try before you buy" donde podemos escribir nuestro propio código Brainfuck para que el servidor lo ejecute.
 
 <img width="1886" height="868" alt="mind6" src="https://github.com/user-attachments/assets/d8de1223-f905-4a3d-84e0-31bd53071861" />
+
+Para entender qué hace realmente el servidor, copiamos el código Brainfuck del ejemplo "Hello, World" y lo pegamos en un intérprete de Brainfuck online (dcode.fr). Al decodificarlo confirmamos que efectivamente imprime la cadena "Hello, World". La clave de esta máquina está en que el servidor no solo interpreta nuestro Brainfuck, sino que toma la SALIDA de ese programa y la ejecuta como código Python del lado del servidor; es decir, si logramos que nuestro programa Brainfuck imprima un comando de Python, el servidor lo ejecutará por nosotros, lo que nos abre la puerta a una ejecución remota de comandos (RCE).
+
+<img width="1886" height="868" alt="mind7" src="https://github.com/user-attachments/assets/670ddd26-ec1e-4524-a630-dea8edc296b5" />
