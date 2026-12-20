@@ -41,3 +41,7 @@ Con esa idea en mente, nos vamos a la web revshells.com para generar una reverse
 Ahora copiamos esa reverse shell de Python y, en lugar del intérprete, utilizamos el codificador (encoder) de Brainfuck de dcode.fr: pegamos el one-liner de Python en el campo de texto plano y lo convertimos a Brainfuck. El resultado es un enorme bloque de símbolos Brainfuck que, al ser ejecutado por el servidor, imprimirá nuestra reverse shell de Python, que a su vez será ejecutada por el intérprete de Python del servidor.
 
 <img width="1886" height="868" alt="mind9" src="https://github.com/user-attachments/assets/61f5eacb-5f24-46f1-af2c-92d2972da8fe" />
+
+Antes de lanzar el ataque, nos ponemos en escucha en nuestra máquina atacante por el puerto 443 con la herramienta netcat, para recibir la conexión entrante de la reverse shell.
+
+<img width="1327" height="293" alt="mind10" src="https://github.com/user-attachments/assets/4c95f08c-4693-4d5b-9892-856e112358a5" />
