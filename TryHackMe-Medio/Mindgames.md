@@ -108,3 +108,7 @@ Para transferir nuestro engine a la máquina víctima, levantamos un servidor we
 Desde la máquina víctima, situándonos en el directorio /tmp, descargamos el archivo shell.so con la herramienta wget.
 
 <img width="1849" height="665" alt="mind19" src="https://github.com/user-attachments/assets/89cea668-a5e9-4c1e-b1e9-ef7f64d07f58" />
+
+Una vez tenemos shell.so en la máquina víctima, invocamos openssl indicándole que cargue nuestro engine malicioso con openssl req -engine ./shell.so. Al ejecutarse el constructor de nuestra biblioteca heredando las capabilities de openssl, obtenemos una shell como root. Lo confirmamos con whoami y, finalmente, leemos la última flag en /root/root.txt.
+
+<img width="1580" height="460" alt="mind20" src="https://github.com/user-attachments/assets/69382e77-f888-403c-a996-999bd6159d46" />
