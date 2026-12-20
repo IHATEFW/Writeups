@@ -49,3 +49,7 @@ Antes de lanzar el ataque, nos ponemos en escucha en nuestra máquina atacante p
 Volvemos a la web de la máquina víctima, pegamos nuestro payload de Brainfuck en el cuadro de texto "Try before you buy" y presionamos "Run it!".
 
 <img width="1604" height="899" alt="mind11" src="https://github.com/user-attachments/assets/14c12e3f-87e4-464d-808d-92d1f7f13779" />
+
+Al cabo de unos segundos, en nuestro listener recibimos la conexión de la reverse shell. Ejecutamos el comando whoami y vemos que somos el usuario mindgames. ¡Ya ganamos acceso a la máquina víctima!
+
+<img width="1447" height="346" alt="mind12" src="https://github.com/user-attachments/assets/c4b48e95-89a5-4bd7-bace-6142faa37144" />
