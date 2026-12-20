@@ -67,3 +67,7 @@ stty rows 50 columns 358
 ```
 
 <img width="1450" height="410" alt="mind13" src="https://github.com/user-attachments/assets/b4235894-2610-4f09-a566-7233920af0d3" />
+
+Con la terminal ya estabilizada, nos movemos al directorio /home/mindgames. Listamos su contenido y, además del directorio webserver (donde vive la aplicación web), encontramos el archivo user.txt; también notamos que el .bash_history apunta a /dev/null para que no queden rastros de los comandos. Leemos el archivo user.txt con cat y obtenemos la primera flag.
+
+<img width="1852" height="775" alt="mind14" src="https://github.com/user-attachments/assets/20fe0629-f58f-47ee-bdd8-d53c892d7370" />
