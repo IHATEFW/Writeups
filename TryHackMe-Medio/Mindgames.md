@@ -9,3 +9,9 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 <img width="1885" height="896" alt="mind1" src="https://github.com/user-attachments/assets/b9c67501-13ee-4558-8c98-1ca63a93335b" />
 
 <img width="1866" height="900" alt="mind2" src="https://github.com/user-attachments/assets/298ea413-4224-41a4-9845-99bd15f31b90" />
+
+## 🔎 ENUMERACIÓN
+
+Comenzaremos con la fase de enumeración/reconocimiento. En primera instancia, le lanzamos una traza ICMP con el comando ping a la dirección ip que nos entregaron, para comprobar si la máquina víctima está encendida; vemos que responde correctamente. Acto seguido, le lanzamos un ping con la opción -R (Record Route), que nos va registrando los nodos por los que pasa el paquete tanto en la ida como en la vuelta, confirmando que atravesamos nodos intermediarios; por eso el TTL es 62 y no 64, lo que nos indica que nos enfrentamos a una máquina Linux.
+
+<img width="1866" height="900" alt="mind3" src="https://github.com/user-attachments/assets/03c199c3-45e7-44bd-aea8-5c8ab38dccd3" />
