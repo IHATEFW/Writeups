@@ -112,3 +112,7 @@ Desde la máquina víctima, situándonos en el directorio /tmp, descargamos el a
 Una vez tenemos shell.so en la máquina víctima, invocamos openssl indicándole que cargue nuestro engine malicioso con openssl req -engine ./shell.so. Al ejecutarse el constructor de nuestra biblioteca heredando las capabilities de openssl, obtenemos una shell como root. Lo confirmamos con whoami y, finalmente, leemos la última flag en /root/root.txt.
 
 <img width="1580" height="460" alt="mind20" src="https://github.com/user-attachments/assets/69382e77-f888-403c-a996-999bd6159d46" />
+
+Copiamos la flag de root, la pegamos en la web de TryHackMe y listo, ¡máquina hackeada! Mindgames nos ha enseñado lo peligroso que es ejecutar entrada del usuario del lado del servidor (en este caso, a través de un intérprete de Brainfuck que terminaba evaluando Python) y cómo una capability mal asignada a un binario tan común como openssl puede costarnos el root de toda la máquina.
+
+<img width="1886" height="885" alt="mind21" src="https://github.com/user-attachments/assets/fe2b6bcb-e4d5-4541-bd58-3f32294d4cca" />
