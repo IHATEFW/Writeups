@@ -37,3 +37,7 @@ Para entender qué hace realmente el servidor, copiamos el código Brainfuck del
 Con esa idea en mente, nos vamos a la web revshells.com para generar una reverse shell. Rellenamos nuestra ip de atacante (192.168.138.254) y el puerto de escucha (443), y elegimos la opción "Python3 shortest", que nos entrega una reverse shell de Python de una sola línea, lista para ser ejecutada.
 
 <img width="1886" height="868" alt="mind8" src="https://github.com/user-attachments/assets/873bcd83-1992-416f-8061-481b0dab2c95" />
+
+Ahora copiamos esa reverse shell de Python y, en lugar del intérprete, utilizamos el codificador (encoder) de Brainfuck de dcode.fr: pegamos el one-liner de Python en el campo de texto plano y lo convertimos a Brainfuck. El resultado es un enorme bloque de símbolos Brainfuck que, al ser ejecutado por el servidor, imprimirá nuestra reverse shell de Python, que a su vez será ejecutada por el intérprete de Python del servidor.
+
+<img width="1886" height="868" alt="mind9" src="https://github.com/user-attachments/assets/61f5eacb-5f24-46f1-af2c-92d2972da8fe" />
