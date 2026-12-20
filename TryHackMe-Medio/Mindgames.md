@@ -75,3 +75,9 @@ Con la terminal ya estabilizada, nos movemos al directorio /home/mindgames. List
 Copiamos la flag de usuario y la pegamos en la web de TryHackMe, que nos la da por válida.
 
 <img width="1851" height="865" alt="mind15" src="https://github.com/user-attachments/assets/b8f1d63c-b69e-48e7-8d05-13151d832165" />
+
+## 🔑 ESCALADA DE PRIVILEGIOS
+
+Comenzaremos con la fase de escalada de privilegios. Tras comprobar que no contamos con permisos de sudo interesantes, buscamos binarios con capabilities especiales mediante el comando getcap -r / 2>/dev/null. Nos llama la atención que el binario /usr/bin/openssl tiene asignada la capability cap_setuid+ep, lo que le permite cambiar su UID a 0 (root) aunque no sea un binario SUID. Esta será nuestra vía de escalada.
+
+<img width="1799" height="364" alt="mind16" src="https://github.com/user-attachments/assets/2d1253ae-08e5-4d7d-b8f5-425cd44e1ab9" />
