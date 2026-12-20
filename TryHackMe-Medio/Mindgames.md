@@ -53,3 +53,17 @@ Volvemos a la web de la máquina víctima, pegamos nuestro payload de Brainfuck 
 Al cabo de unos segundos, en nuestro listener recibimos la conexión de la reverse shell. Ejecutamos el comando whoami y vemos que somos el usuario mindgames. ¡Ya ganamos acceso a la máquina víctima!
 
 <img width="1447" height="346" alt="mind12" src="https://github.com/user-attachments/assets/c4b48e95-89a5-4bd7-bace-6142faa37144" />
+
+Procederemos a realizar el tratamiento de la TTY, para que tengamos una terminal estable, que podamos ejecutar CTRL + L y se nos limpie la pantalla, que podamos ejecutar CTRL + C y la reverse shell no se caíga, esto lo haremos con los siguientes comandos:
+
+```bash
+script /dev/null -c bash
+CTRL + Z
+stty raw -echo;fg
+reset xterm
+export TERM=xterm
+export SHELL=bash
+stty rows 50 columns 358
+```
+
+<img width="1450" height="410" alt="mind13" src="https://github.com/user-attachments/assets/b4235894-2610-4f09-a566-7233920af0d3" />
