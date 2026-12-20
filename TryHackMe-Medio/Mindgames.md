@@ -23,3 +23,7 @@ Realizaremos un escaneo de puertos con la herramienta nmap, esto para poder iden
 Seguiremos enumerando con nmap, pero esta vez indicándole que nos lance un conjunto básico de scripts de reconocimiento y que nos enumere la versión de dichos servicios. Vemos que el puerto 22 corre OpenSSH 7.6p1 sobre Ubuntu, y que el puerto 80 no es un Apache ni un Nginx tradicional, sino un servidor web escrito en Golang (net/http), con el http-title "Mindgames". Este detalle es importante, porque al tratarse de un servicio hecho a medida suele esconder la vulnerabilidad de la máquina.
 
 <img width="1886" height="868" alt="mind5" src="https://github.com/user-attachments/assets/15c750bc-8568-4f94-a88a-7965471064aa" />
+
+Revisamos la web del puerto 80 en el navegador y nos encontramos con una curiosa aplicación: un intérprete online del esotérico lenguaje de programación Brainfuck. La propia web bromea con que "a veces la gente tiene malas ideas... y a veces esas malas ideas se convierten en una máquina CTF". Nos ofrece dos ejemplos ya escritos (un "Hello, World" y una secuencia de Fibonacci) y, lo más interesante, un cuadro de texto "Try before you buy" donde podemos escribir nuestro propio código Brainfuck para que el servidor lo ejecute.
+
+<img width="1886" height="868" alt="mind6" src="https://github.com/user-attachments/assets/d8de1223-f905-4a3d-84e0-31bd53071861" />
