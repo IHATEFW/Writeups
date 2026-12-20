@@ -31,3 +31,9 @@ Revisamos la web del puerto 80 en el navegador y nos encontramos con una curiosa
 Para entender qué hace realmente el servidor, copiamos el código Brainfuck del ejemplo "Hello, World" y lo pegamos en un intérprete de Brainfuck online (dcode.fr). Al decodificarlo confirmamos que efectivamente imprime la cadena "Hello, World". La clave de esta máquina está en que el servidor no solo interpreta nuestro Brainfuck, sino que toma la SALIDA de ese programa y la ejecuta como código Python del lado del servidor; es decir, si logramos que nuestro programa Brainfuck imprima un comando de Python, el servidor lo ejecutará por nosotros, lo que nos abre la puerta a una ejecución remota de comandos (RCE).
 
 <img width="1886" height="868" alt="mind7" src="https://github.com/user-attachments/assets/670ddd26-ec1e-4524-a630-dea8edc296b5" />
+
+## 💣 EXPLOTACIÓN
+
+Con esa idea en mente, nos vamos a la web revshells.com para generar una reverse shell. Rellenamos nuestra ip de atacante (192.168.138.254) y el puerto de escucha (443), y elegimos la opción "Python3 shortest", que nos entrega una reverse shell de Python de una sola línea, lista para ser ejecutada.
+
+<img width="1886" height="868" alt="mind8" src="https://github.com/user-attachments/assets/873bcd83-1992-416f-8061-481b0dab2c95" />
