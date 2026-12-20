@@ -45,3 +45,7 @@ Ahora copiamos esa reverse shell de Python y, en lugar del intérprete, utilizam
 Antes de lanzar el ataque, nos ponemos en escucha en nuestra máquina atacante por el puerto 443 con la herramienta netcat, para recibir la conexión entrante de la reverse shell.
 
 <img width="1327" height="293" alt="mind10" src="https://github.com/user-attachments/assets/4c95f08c-4693-4d5b-9892-856e112358a5" />
+
+Volvemos a la web de la máquina víctima, pegamos nuestro payload de Brainfuck en el cuadro de texto "Try before you buy" y presionamos "Run it!".
+
+<img width="1604" height="899" alt="mind11" src="https://github.com/user-attachments/assets/14c12e3f-87e4-464d-808d-92d1f7f13779" />
