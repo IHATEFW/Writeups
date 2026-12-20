@@ -19,3 +19,7 @@ Comenzaremos con la fase de enumeración/reconocimiento. En primera instancia, l
 Realizaremos un escaneo de puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima. Una vez ejecutado, podemos darnos cuenta de que existen 2 puertos abiertos: el 22 y el 80, correspondientes a los servicios SSH y HTTP.
 
 <img width="1885" height="643" alt="mind4" src="https://github.com/user-attachments/assets/4f88cf0a-0f07-4856-8d54-9bbc2bc6a4e4" />
+
+Seguiremos enumerando con nmap, pero esta vez indicándole que nos lance un conjunto básico de scripts de reconocimiento y que nos enumere la versión de dichos servicios. Vemos que el puerto 22 corre OpenSSH 7.6p1 sobre Ubuntu, y que el puerto 80 no es un Apache ni un Nginx tradicional, sino un servidor web escrito en Golang (net/http), con el http-title "Mindgames". Este detalle es importante, porque al tratarse de un servicio hecho a medida suele esconder la vulnerabilidad de la máquina.
+
+<img width="1886" height="868" alt="mind5" src="https://github.com/user-attachments/assets/15c750bc-8568-4f94-a88a-7965471064aa" />
