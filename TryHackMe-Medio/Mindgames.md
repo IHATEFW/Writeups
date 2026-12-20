@@ -81,3 +81,22 @@ Copiamos la flag de usuario y la pegamos en la web de TryHackMe, que nos la da p
 Comenzaremos con la fase de escalada de privilegios. Tras comprobar que no contamos con permisos de sudo interesantes, buscamos binarios con capabilities especiales mediante el comando getcap -r / 2>/dev/null. Nos llama la atención que el binario /usr/bin/openssl tiene asignada la capability cap_setuid+ep, lo que le permite cambiar su UID a 0 (root) aunque no sea un binario SUID. Esta será nuestra vía de escalada.
 
 <img width="1799" height="364" alt="mind16" src="https://github.com/user-attachments/assets/2d1253ae-08e5-4d7d-b8f5-425cd44e1ab9" />
+
+Según GTFOBins, openssl con la capability cap_setuid puede cargar un "engine" (una biblioteca compartida .so) y ejecutar su código con privilegios de root. Así que, en nuestra máquina atacante, creamos un pequeño engine malicioso en C: en su constructor llama a setuid(0), setgid(0) y lanza una shell /bin/bash. Lo compilamos como biblioteca compartida (.so) con gcc de la siguiente manera:
+
+```c
+#include <unistd.h>
+#include <stdlib.h>
+
+__attribute__((constructor)) void init() {
+    setuid(0);
+    setgid(0);
+    system("/bin/bash");
+}
+```
+
+```bash
+gcc -w -fPIC -shared -o shell.so shell.c
+```
+
+<img width="1857" height="850" alt="mind17" src="https://github.com/user-attachments/assets/4f1ae6d8-4180-420e-982a-08c755f99157" />
