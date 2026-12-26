@@ -17,6 +17,8 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 <img width="1864" height="638" alt="room5" src="https://github.com/user-attachments/assets/25cb5d75-de72-41b2-8b55-25e182d68da7" />
 
+<img width="1856" height="862" alt="room6" src="https://github.com/user-attachments/assets/ce0bcfea-6ef8-4bee-9ccd-5654d00179ae" />
+
 ## 💣 EXPLOTACIÓN
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
