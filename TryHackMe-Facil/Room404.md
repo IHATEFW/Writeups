@@ -25,3 +25,7 @@ Comenzaremos con la fase de enumeración/reconocimiento. En primera instancia, l
 Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima. Una vez ejecutado, podemos darnos cuenta de que existen 2 puertos abiertos, el 22 y el 8080, correspondientes a los servicios SSH y HTTP (http-proxy).
 
 <img width="1864" height="638" alt="room5" src="https://github.com/user-attachments/assets/25cb5d75-de72-41b2-8b55-25e182d68da7" />
+
+Ya con los puertos identificados, seguiremos enumerando con nmap, pero esta vez indicándole que nos lance el conjunto básico de scripts de reconocimiento y que nos enumere la versión de dichos servicios. Una vez ejecutado, vemos que el puerto 22 corre OpenSSH 9.6p1 sobre Ubuntu, y el puerto 8080 corre un servidor Werkzeug httpd 3.0.1 (Python 3.12.3), es decir, una aplicación Flask. Lo más interesante es que el script http-git ya nos está avisando de que existe un repositorio Git expuesto en /.git/, con el último commit "initial Byte Lotus guest platform".
+
+<img width="1856" height="862" alt="room6" src="https://github.com/user-attachments/assets/ce0bcfea-6ef8-4bee-9ccd-5654d00179ae" />
