@@ -15,3 +15,9 @@ Una vez iniciada la sala, TryHackMe nos levanta la máquina víctima (Room404v2)
 Antes de empezar, leemos el briefing de la sala, que nos entrega el contexto: un hotel llamado "Byte Lotus" con una plataforma de experiencia para huéspedes que "salió en vivo con prisa" y donde el desarrollador del turno de noche "entregó más que solo el sitio web". Ya nos están adelantando que hay algo expuesto de más y que el puerto 8080 está abierto de par en par.
 
 <img width="1880" height="908" alt="room3" src="https://github.com/user-attachments/assets/8a095ad8-02d3-4372-bfbd-1aa7f8051f30" />
+
+## 🔎 ENUMERACIÓN
+
+Comenzaremos con la fase de enumeración/reconocimiento. En primera instancia, lanzaremos una traza ICMP con el comando ping a la dirección ip que nos entregaron, esto para comprobar si la máquina víctima está encendida, vemos que efectivamente responde. A su vez le lanzamos un ping -R para registrar la ruta y notamos que pasamos por nodos intermediarios tanto en la ida como en la vuelta, además el TTL es 62 y no 64, lo que nos indica que nos enfrentamos a una máquina Linux.
+
+<img width="1880" height="908" alt="room4" src="https://github.com/user-attachments/assets/ff075742-8a95-4714-898b-3261b59e7408" />
