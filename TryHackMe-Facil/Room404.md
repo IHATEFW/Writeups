@@ -45,3 +45,9 @@ El botón de reserva apunta a /booking, pero al visitarlo nos devuelve un 404 No
 En lugar de eso, vamos directo al hallazgo del nmap y visitamos /.git/ en el navegador. Efectivamente, el servidor tiene habilitado el listado de directorios y podemos visualizar toda la estructura interna del repositorio (HEAD, config, logs/, objects/, refs/, etc.). Con esto confirmamos que el repositorio Git completo está expuesto y es totalmente descargable.
 
 <img width="1410" height="643" alt="room10" src="https://github.com/user-attachments/assets/022f7407-7b84-4955-8478-4fbe987f07c8" />
+
+## 💣 EXPLOTACIÓN
+
+Para reconstruir el repositorio a partir de los objetos expuestos, utilizaremos la herramienta git-dumper, la cual automatiza la descarga de un .git publicado en un sitio web y la recomposición de todo el árbol de archivos del proyecto. Buscamos en el navegador su repositorio oficial en GitHub (arthaud/git-dumper).
+
+<img width="1900" height="890" alt="room11" src="https://github.com/user-attachments/assets/1e338474-300e-4f98-bf23-408e90a99153" />
