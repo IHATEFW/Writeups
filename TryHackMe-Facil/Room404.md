@@ -41,3 +41,7 @@ Ahora revisaremos la web del puerto 8080 desde el navegador, donde nos encontram
 El botón de reserva apunta a /booking, pero al visitarlo nos devuelve un 404 Not Found, por lo que esa ruta no está implementada. Esto encaja perfecto con el nombre de la sala: lo interesante no está en las rutas visibles, sino en las que "nunca se listan".
 
 <img width="1431" height="433" alt="room9" src="https://github.com/user-attachments/assets/84871f2f-baa9-4508-90a1-bd3c98afef7d" />
+
+En lugar de eso, vamos directo al hallazgo del nmap y visitamos /.git/ en el navegador. Efectivamente, el servidor tiene habilitado el listado de directorios y podemos visualizar toda la estructura interna del repositorio (HEAD, config, logs/, objects/, refs/, etc.). Con esto confirmamos que el repositorio Git completo está expuesto y es totalmente descargable.
+
+<img width="1410" height="643" alt="room10" src="https://github.com/user-attachments/assets/022f7407-7b84-4955-8478-4fbe987f07c8" />
