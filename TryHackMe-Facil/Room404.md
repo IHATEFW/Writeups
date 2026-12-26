@@ -37,3 +37,7 @@ Para confirmar las tecnologías, lanzaremos el comando whatweb, el cual actúa c
 Ahora revisaremos la web del puerto 8080 desde el navegador, donde nos encontramos con la landing del hotel Byte Lotus, una página elegante que habla de su "plataforma inteligente de experiencia para huéspedes", con un botón "Reserve a stay". A simple vista no hay nada explotable, pero ya sabemos por el nmap que hay un .git corriendo por detrás.
 
 <img width="1871" height="907" alt="room8" src="https://github.com/user-attachments/assets/5c253e32-c52a-4d9b-b3c8-028a8bd62602" />
+
+El botón de reserva apunta a /booking, pero al visitarlo nos devuelve un 404 Not Found, por lo que esa ruta no está implementada. Esto encaja perfecto con el nombre de la sala: lo interesante no está en las rutas visibles, sino en las que "nunca se listan".
+
+<img width="1431" height="433" alt="room9" src="https://github.com/user-attachments/assets/84871f2f-baa9-4508-90a1-bd3c98afef7d" />
