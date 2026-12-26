@@ -22,7 +22,7 @@ Comenzaremos con la fase de enumeración/reconocimiento. En primera instancia, l
 
 <img width="1880" height="908" alt="room4" src="https://github.com/user-attachments/assets/ff075742-8a95-4714-898b-3261b59e7408" />
 
-Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima. Una vez ejecutado, podemos darnos cuenta de que existen 2 puertos abiertos, el 22 y el 8080, correspondientes a los servicios SSH y HTTP (http-proxy).
+Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima. Una vez ejecutado, podemos darnos cuenta de que existen 2 puertos abiertos, el 22 y el 8080, correspondientes a los servicios SSH y HTTP (http-proxy)
 
 <img width="1864" height="638" alt="room5" src="https://github.com/user-attachments/assets/25cb5d75-de72-41b2-8b55-25e182d68da7" />
 
