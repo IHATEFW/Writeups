@@ -5,6 +5,10 @@
 
 Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de la vpn, que tendrá como extensión .ovpn y te conectas desde tu terminal ejecutando sudo openvpn archivo.ovpn. Una vez establecida la conexión (mensaje Initialization Sequence Completed), ingresas a la habitación que deseas resolver y presionas Start Machine. TryHackMe desplegará una máquina virtual víctima y, cuando termine de iniciarse, te entregará la dirección ip de la máquina víctima.
 
+<img width="1880" height="908" alt="room1" src="https://github.com/user-attachments/assets/47b200bf-2358-4f71-83fc-dc794b0a19f2" />
+
+<img width="1880" height="908" alt="room2" src="https://github.com/user-attachments/assets/37c5440a-b5e5-4c63-9708-4a452f3427b3" />
+
 ## 🔎 ENUMERACIÓN
 
 ## 💣 EXPLOTACIÓN
