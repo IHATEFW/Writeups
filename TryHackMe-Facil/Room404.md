@@ -75,3 +75,7 @@ Abrimos el README.md y ahí está lo que buscábamos: una nota del desarrollador
 Copiamos la flag y la pegamos en la web de TryHackMe, dando la sala por completada. ¡Máquina resuelta!
 
 <img width="1900" height="890" alt="room17" src="https://github.com/user-attachments/assets/986ae7a5-3adb-4ed6-b3a4-74cdc0ef5b49" />
+
+## 🛡️ MITIGACIÓN
+
+Esta sala no cuenta con una fase de escalada de privilegios: todo el impacto proviene de una mala práctica de despliegue. La raíz del problema es que el directorio .git quedó publicado y accesible desde la web, permitiendo a cualquier persona reconstruir el código fuente completo del proyecto y, con él, información sensible. En este laboratorio fue una flag, pero en un entorno real podrían ser credenciales, claves de API, tokens o la propia lógica de negocio de la aplicación.
