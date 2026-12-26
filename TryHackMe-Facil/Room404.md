@@ -55,3 +55,7 @@ Para reconstruir el repositorio a partir de los objetos expuestos, utilizaremos 
 Para no ensuciar nuestro sistema con dependencias, nos creamos un entorno virtual de Python, lo activamos e instalamos git-dumper con pip dentro de él.
 
 <img width="1900" height="890" alt="room12" src="https://github.com/user-attachments/assets/7af7bac7-d444-4f02-8b04-d37b8eb0ac98" />
+
+Con la herramienta ya lista, lanzamos git-dumper apuntando a http://10.64.191.211:8080/.git y le indicamos que vuelque todo en una carpeta llamada archivos_recuperados. La herramienta va recorriendo recursivamente todos los objetos del repositorio (HEAD, config, objects/, logs/, refs/...) y los descarga uno a uno.
+
+<img width="1900" height="890" alt="room13" src="https://github.com/user-attachments/assets/a1483124-e2fb-4f79-8285-ea7bdf666444" />
