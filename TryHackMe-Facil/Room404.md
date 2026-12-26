@@ -71,3 +71,7 @@ Dentro de ella encontramos el código fuente del proyecto ya recuperado: un app.
 Abrimos el README.md y ahí está lo que buscábamos: una nota del desarrollador que dice "Staging flag (remove before launch)" seguida de la flag THM{byt3_l0tus_n3v3r_f0rg3ts}. El desarrollador del turno de noche dejó la flag commiteada en el repositorio y olvidó quitarla antes de publicar, tal como nos adelantaba el briefing de la sala.
 
 <img width="1900" height="890" alt="room16" src="https://github.com/user-attachments/assets/b3d71645-a41e-4274-963d-bfb0291bcb55" />
+
+Copiamos la flag y la pegamos en la web de TryHackMe, dando la sala por completada. ¡Máquina resuelta!
+
+<img width="1900" height="890" alt="room17" src="https://github.com/user-attachments/assets/986ae7a5-3adb-4ed6-b3a4-74cdc0ef5b49" />
