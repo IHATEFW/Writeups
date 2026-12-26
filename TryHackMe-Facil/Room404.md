@@ -79,3 +79,5 @@ Copiamos la flag y la pegamos en la web de TryHackMe, dando la sala por completa
 ## 🛡️ MITIGACIÓN
 
 Esta sala no cuenta con una fase de escalada de privilegios: todo el impacto proviene de una mala práctica de despliegue. La raíz del problema es que el directorio .git quedó publicado y accesible desde la web, permitiendo a cualquier persona reconstruir el código fuente completo del proyecto y, con él, información sensible. En este laboratorio fue una flag, pero en un entorno real podrían ser credenciales, claves de API, tokens o la propia lógica de negocio de la aplicación.
+
+Para remediarlo recomendamos: nunca subir el directorio .git a producción (desplegar solamente el código, no el repositorio); configurar el servidor web para denegar explícitamente el acceso a cualquier ruta que contenga .git; deshabilitar el listado de directorios; y, sobre todo, no almacenar secretos ni flags dentro del repositorio (en su lugar usar variables de entorno o un gestor de secretos) y rotar de inmediato cualquier credencial que haya quedado expuesta en el historial de commits.
