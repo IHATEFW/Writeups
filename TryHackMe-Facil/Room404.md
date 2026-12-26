@@ -11,3 +11,7 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 Una vez iniciada la sala, TryHackMe nos levanta la máquina víctima (Room404v2) y nos entrega su dirección ip 10.64.191.211, que será nuestro objetivo durante toda la resolución.
 
 <img width="1880" height="908" alt="room2" src="https://github.com/user-attachments/assets/37c5440a-b5e5-4c63-9708-4a452f3427b3" />
+
+Antes de empezar, leemos el briefing de la sala, que nos entrega el contexto: un hotel llamado "Byte Lotus" con una plataforma de experiencia para huéspedes que "salió en vivo con prisa" y donde el desarrollador del turno de noche "entregó más que solo el sitio web". Ya nos están adelantando que hay algo expuesto de más y que el puerto 8080 está abierto de par en par.
+
+<img width="1880" height="908" alt="room3" src="https://github.com/user-attachments/assets/8a095ad8-02d3-4372-bfbd-1aa7f8051f30" />
