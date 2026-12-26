@@ -51,3 +51,7 @@ En lugar de eso, vamos directo al hallazgo del nmap y visitamos /.git/ en el nav
 Para reconstruir el repositorio a partir de los objetos expuestos, utilizaremos la herramienta git-dumper, la cual automatiza la descarga de un .git publicado en un sitio web y la recomposición de todo el árbol de archivos del proyecto. Buscamos en el navegador su repositorio oficial en GitHub (arthaud/git-dumper).
 
 <img width="1900" height="890" alt="room11" src="https://github.com/user-attachments/assets/1e338474-300e-4f98-bf23-408e90a99153" />
+
+Para no ensuciar nuestro sistema con dependencias, nos creamos un entorno virtual de Python, lo activamos e instalamos git-dumper con pip dentro de él.
+
+<img width="1900" height="890" alt="room12" src="https://github.com/user-attachments/assets/7af7bac7-d444-4f02-8b04-d37b8eb0ac98" />
