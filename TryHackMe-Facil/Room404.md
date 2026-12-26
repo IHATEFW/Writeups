@@ -1,6 +1,6 @@
 # ROOM 404
 
-La máquina Room 404 de la plataforma TryHackMe.com es una máquina de dificultad "Fácil", parte del evento Hacker Holidays 2026 (Día 2), que nos enseña a detectar un repositorio .git expuesto en un servidor web y a reconstruirlo por completo para filtrar información sensible. El objetivo es la plataforma de huéspedes "Byte Lotus", levantada apresuradamente sobre un servidor Werkzeug/Flask en el puerto 8080, donde el desarrollador del turno de noche dejó publicado el directorio .git del proyecto. Aprovechando esto, dumpeamos el repositorio completo con git-dumper, recuperamos el código fuente y encontramos la flag olvidada dentro del README.md de staging.
+La máquina Room 404 de la plataforma TryHackMe.com es una máquina de dificultad "Fácil", parte del evento Hacker Holidays 2026 (Día 2), que nos enseña a detectar un repositorio .git expuesto en un servidor web y a reconstruirlo por completo para filtrar información sensible. El objetivo es la plataforma de huéspedes "Byte Lotus", levantada apresuradamente sobre un servidor Werkzeug/Flask en el puerto 8080, donde el desarrollador del turno de noche dejó publicado el directorio .git del proyecto. Aprovechando esto, volcamos el repositorio completo con git-dumper, recuperamos el código fuente y encontramos la flag olvidada dentro del README.md de staging.
 
 ## 🚀 DESPLIEGUE DE MÁQUINA
 
