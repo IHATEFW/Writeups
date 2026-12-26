@@ -29,3 +29,7 @@ Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para 
 Ya con los puertos identificados, seguiremos enumerando con nmap, pero esta vez indicándole que nos lance el conjunto básico de scripts de reconocimiento y que nos enumere la versión de dichos servicios. Una vez ejecutado, vemos que el puerto 22 corre OpenSSH 9.6p1 sobre Ubuntu, y el puerto 8080 corre un servidor Werkzeug httpd 3.0.1 (Python 3.12.3), es decir, una aplicación Flask. Lo más interesante es que el script http-git ya nos está avisando de que existe un repositorio Git expuesto en /.git/, con el último commit "initial Byte Lotus guest platform".
 
 <img width="1856" height="862" alt="room6" src="https://github.com/user-attachments/assets/ce0bcfea-6ef8-4bee-9ccd-5654d00179ae" />
+
+Para confirmar las tecnologías, lanzaremos el comando whatweb, el cual actúa como un wappalyzer pero a nivel de consola, detectando todas las tecnologías que se están empleando en la web del puerto 8080. Nos confirma el HTTPServer Werkzeug/3.0.1 Python/3.12.3 y el título "Byte Lotus — Stay Noticed".
+
+<img width="1841" height="325" alt="room7" src="https://github.com/user-attachments/assets/f5b03a66-5d9a-44c2-ab01-958c9991d0a5" />
