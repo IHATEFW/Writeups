@@ -33,3 +33,7 @@ Ya con los puertos identificados, seguiremos enumerando con nmap, pero esta vez 
 Para confirmar las tecnologías, lanzaremos el comando whatweb, el cual actúa como un wappalyzer pero a nivel de consola, detectando todas las tecnologías que se están empleando en la web del puerto 8080. Nos confirma el HTTPServer Werkzeug/3.0.1 Python/3.12.3 y el título "Byte Lotus — Stay Noticed".
 
 <img width="1841" height="325" alt="room7" src="https://github.com/user-attachments/assets/f5b03a66-5d9a-44c2-ab01-958c9991d0a5" />
+
+Ahora revisaremos la web del puerto 8080 desde el navegador, donde nos encontramos con la landing del hotel Byte Lotus, una página elegante que habla de su "plataforma inteligente de experiencia para huéspedes", con un botón "Reserve a stay". A simple vista no hay nada explotable, pero ya sabemos por el nmap que hay un .git corriendo por detrás.
+
+<img width="1871" height="907" alt="room8" src="https://github.com/user-attachments/assets/5c253e32-c52a-4d9b-b3c8-028a8bd62602" />
