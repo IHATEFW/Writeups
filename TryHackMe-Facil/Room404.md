@@ -59,3 +59,7 @@ Para no ensuciar nuestro sistema con dependencias, nos creamos un entorno virtua
 Con la herramienta ya lista, lanzamos git-dumper apuntando a http://10.64.191.211:8080/.git y le indicamos que vuelque todo en una carpeta llamada archivos_recuperados. La herramienta va recorriendo recursivamente todos los objetos del repositorio (HEAD, config, objects/, logs/, refs/...) y los descarga uno a uno.
 
 <img width="1900" height="890" alt="room13" src="https://github.com/user-attachments/assets/a1483124-e2fb-4f79-8285-ea7bdf666444" />
+
+Una vez terminado el volcado, nos dirigimos a la carpeta archivos_recuperados para revisar todo lo que logramos reconstruir del repositorio.
+
+<img width="1900" height="890" alt="room14" src="https://github.com/user-attachments/assets/848936f3-5ced-4206-90bb-4a8be86d4e92" />
