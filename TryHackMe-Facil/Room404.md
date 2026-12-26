@@ -63,3 +63,7 @@ Con la herramienta ya lista, lanzamos git-dumper apuntando a http://10.64.191.21
 Una vez terminado el volcado, nos dirigimos a la carpeta archivos_recuperados para revisar todo lo que logramos reconstruir del repositorio.
 
 <img width="1900" height="890" alt="room14" src="https://github.com/user-attachments/assets/848936f3-5ced-4206-90bb-4a8be86d4e92" />
+
+Dentro de ella encontramos el código fuente del proyecto ya recuperado: un app.js, un index.html y un README.md. Justamente el README suele ser el archivo donde los desarrolladores dejan notas internas, así que será el primero que revisaremos.
+
+<img width="1900" height="890" alt="room15" src="https://github.com/user-attachments/assets/727be544-9702-4bee-8a68-c010901caa23" />
