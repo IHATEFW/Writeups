@@ -34,6 +34,8 @@ Ahora revisaremos la web del puerto 80, en la cual nos encontramos con un entren
 
 <img width="1870" height="884" alt="fools7" src="https://github.com/user-attachments/assets/c5894345-23c2-4df1-b6c4-72250fa53a5a" />
 
+Intentamos realizar la jugada ganadora, pero la web no nos deja, nos muestra una ventana de error que imita a las de Windows con el mensaje "I'll shut down your PC if you play that." y la torre se queda en su lugar. Esto nos hace sospechar que el bloqueo se está aplicando solamente en el navegador, es decir, del lado del cliente, y que quizás el servidor sí acepte el movimiento.
+
 <img width="1870" height="884" alt="fools8" src="https://github.com/user-attachments/assets/3ed27ed7-0842-4dd4-89e9-991078ff4caf" />
 
 <img width="1870" height="884" alt="fools9" src="https://github.com/user-attachments/assets/2b03a7e1-a90c-44a1-af38-7bdc3ef644b0" />
