@@ -64,6 +64,8 @@ Reenviamos la petición y listo, el servidor acepta el movimiento sin ningún pr
 
 <img width="1860" height="891" alt="fools12" src="https://github.com/user-attachments/assets/42e37f4d-d8e3-4351-961d-8160fdca06a2" />
 
+Copiamos la flag, la pegamos en la web de TryHackMe y listo, máquina hackeada . .
+
 <img width="1860" height="891" alt="fools13" src="https://github.com/user-attachments/assets/7e5baaf0-0a46-400d-94a0-c385c61ca608" />
 
 ## 🔑 ESCALADA DE PRIVILEGIOS
