@@ -68,4 +68,6 @@ Copiamos la flag, la pegamos en la web de TryHackMe y listo, máquina hackeada .
 
 <img width="1860" height="891" alt="fools13" src="https://github.com/user-attachments/assets/7e5baaf0-0a46-400d-94a0-c385c61ca608" />
 
-## 🔑 ESCALADA DE PRIVILEGIOS
+## 🛡️ MITIGACIÓN
+
+Esta sala no cuenta con una fase de escalada de privilegios, ya que el objetivo se cumple abusando de la lógica de la aplicación web. La raíz del problema es que la restricción de la jugada se aplicaba únicamente en el navegador, mientras que el endpoint /api/move la aceptaba sin comprobarla. Todo lo que se ejecuta en el cliente está bajo el control del usuario, por lo que basta con un proxy como Burp Suite para saltárselo.
