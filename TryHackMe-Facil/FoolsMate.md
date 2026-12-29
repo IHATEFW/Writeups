@@ -26,6 +26,8 @@ Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para 
 
 <img width="1841" height="649" alt="fools5" src="https://github.com/user-attachments/assets/ab1f3670-ea59-471c-a83d-493aac0465c9" />
 
+Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herramienta nmap, pero esta vez, indicándole que nos lance un conjunto básico de scripts de reconocimiento y que nos enumere la versión de dichos servicios. Vemos que el puerto 22 corre OpenSSH 9.6p1 sobre Ubuntu y que el puerto 80 corre una aplicación en Node.js con el framework Express, cuyo http-title es "Endgame Trainer".
+
 <img width="1870" height="884" alt="fools6" src="https://github.com/user-attachments/assets/dd653a28-5216-4f8a-8ea9-56371a7863f8" />
 
 <img width="1870" height="884" alt="fools7" src="https://github.com/user-attachments/assets/c5894345-23c2-4df1-b6c4-72250fa53a5a" />
