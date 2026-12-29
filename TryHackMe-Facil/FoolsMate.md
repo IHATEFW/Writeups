@@ -22,6 +22,8 @@ Comenzaremos con la fase de enumeración/reconocimiento, en primera instancia, l
 
 <img width="1857" height="862" alt="fools4" src="https://github.com/user-attachments/assets/9cf6c9a5-6d4b-446c-8045-d0a389320d00" />
 
+Realizaremos un escaneo de todos los puertos con la herramienta nmap, esto para poder identificar los puertos abiertos/expuestos que tenga la máquina víctima. Una vez ejecutado, podemos darnos cuenta de que existen 2 puertos abiertos, el 22 y el 80, correspondientes a los servicios SSH y HTTP.
+
 <img width="1841" height="649" alt="fools5" src="https://github.com/user-attachments/assets/ab1f3670-ea59-471c-a83d-493aac0465c9" />
 
 <img width="1870" height="884" alt="fools6" src="https://github.com/user-attachments/assets/dd653a28-5216-4f8a-8ea9-56371a7863f8" />
