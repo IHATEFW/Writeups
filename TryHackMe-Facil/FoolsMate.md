@@ -48,6 +48,8 @@ Con el proxy configurado y el Intercept activado, volvemos a la web y realizamos
 
 <img width="1525" height="361" alt="fools10" src="https://github.com/user-attachments/assets/383c4dd3-43c6-4f8e-8387-27615d24e151" />
 
+Enviamos dicha petición al Repeater con CTRL + R para poder modificarla y reenviarla las veces que queramos. Al enviarla, vemos que la jugada viaja en un JSON muy simple, con la casilla de origen (from) y la de destino (to), y que el servidor nos responde con el movimiento realizado, el estado de la partida ("ongoing") y la respuesta del bot, que movió su rey de g8 a h8.
+
 <img width="1860" height="891" alt="fools11" src="https://github.com/user-attachments/assets/59295b36-817b-4fbe-af55-b3e704ee1030" />
 
 <img width="1860" height="891" alt="fools12" src="https://github.com/user-attachments/assets/42e37f4d-d8e3-4351-961d-8160fdca06a2" />
