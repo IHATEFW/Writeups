@@ -30,6 +30,8 @@ Una vez ya tenemos los puertos identificados, seguiremos enumerando con la herra
 
 <img width="1870" height="884" alt="fools6" src="https://github.com/user-attachments/assets/dd653a28-5216-4f8a-8ea9-56371a7863f8" />
 
+Ahora revisaremos la web del puerto 80, en la cual nos encontramos con un entrenador de finales de ajedrez, que nos indica "Mate-in-one · White to move", es decir, jugamos con las blancas y tenemos que dar mate en un solo movimiento. Si analizamos el tablero, el rey negro está en g8 encerrado por sus propios peones (f7, g7 y h7) y nuestra torre en a1 tiene la columna completamente libre, por lo que la jugada ganadora es mover la torre de a1 a a8, el clásico mate del pasillo.
+
 <img width="1870" height="884" alt="fools7" src="https://github.com/user-attachments/assets/c5894345-23c2-4df1-b6c4-72250fa53a5a" />
 
 <img width="1870" height="884" alt="fools8" src="https://github.com/user-attachments/assets/3ed27ed7-0842-4dd4-89e9-991078ff4caf" />
