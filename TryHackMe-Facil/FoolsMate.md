@@ -8,6 +8,8 @@ Para desplegar una máquina en TryHackMe, tendrás que descargar el archivo de l
 
 <img width="1872" height="887" alt="fools1" src="https://github.com/user-attachments/assets/da7641c2-0a5d-4ee9-8378-3a099e306444" />
 
+Una vez iniciada la máquina, TryHackMe nos indica que está encendida (FoolsM8_Level1) y nos entrega su dirección ip, que en este caso es 10.66.176.87.
+
 <img width="1872" height="887" alt="fools2" src="https://github.com/user-attachments/assets/538a7b01-ddf4-4394-9ccc-7bff98531703" />
 
 ## 🔎 ENUMERACIÓN
