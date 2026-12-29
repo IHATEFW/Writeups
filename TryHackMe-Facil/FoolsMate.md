@@ -14,6 +14,8 @@ Una vez iniciada la máquina, TryHackMe nos indica que está encendida (FoolsM8_
 
 ## 🔎 ENUMERACIÓN
 
+Antes de comenzar, fijaremos la dirección ip de la máquina víctima como objetivo con settarget, una utilidad de nuestra terminal que nos la deja siempre visible en la barra superior, así la tenemos a mano durante toda la resolución.
+
 <img width="1430" height="312" alt="fools3" src="https://github.com/user-attachments/assets/f16bb45c-cf8b-47fd-8e97-82ada9e493c5" />
 
 <img width="1857" height="862" alt="fools4" src="https://github.com/user-attachments/assets/9cf6c9a5-6d4b-446c-8045-d0a389320d00" />
