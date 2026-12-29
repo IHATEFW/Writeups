@@ -1,3 +1,4 @@
+La máquina Fools Mate de la plataforma TryHackMe.com es una máquina de dificultad "Fácil", que nos enseña por qué nunca se debe confiar en las validaciones del lado del cliente. Nos enfrentamos a "Endgame Trainer", una web de ajedrez en Node.js/Express que nos plantea un mate en uno, pero que nos bloquea con una ventana de error al intentar hacer la jugada ganadora. Utilizando Burp Suite interceptamos la petición a /api/move, la modificamos desde el Repeater para enviar el movimiento directamente al servidor y conseguimos el jaque mate junto con la flag.
 
 # FOOLS MATE
 
