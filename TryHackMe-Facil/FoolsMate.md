@@ -18,6 +18,8 @@ Antes de comenzar, fijaremos la dirección ip de la máquina víctima como objet
 
 <img width="1430" height="312" alt="fools3" src="https://github.com/user-attachments/assets/f16bb45c-cf8b-47fd-8e97-82ada9e493c5" />
 
+Comenzaremos con la fase de enumeración/reconocimiento, en primera instancia, lanzaremos una traza ICMP con el comando ping a la dirección ip que nos entregaron, esto para ver si la máquina víctima está encendida, vemos que efectivamente responde. A su vez le lanzamos un ping -R para registrar la ruta, que nos indica que estamos pasando por nodos intermediarios tanto en la ida como en la vuelta, por eso el TTL es 62 y no 64, valor que nos sugiere que nos enfrentamos a una máquina Linux.
+
 <img width="1857" height="862" alt="fools4" src="https://github.com/user-attachments/assets/9cf6c9a5-6d4b-446c-8045-d0a389320d00" />
 
 <img width="1841" height="649" alt="fools5" src="https://github.com/user-attachments/assets/ab1f3670-ea59-471c-a83d-493aac0465c9" />
