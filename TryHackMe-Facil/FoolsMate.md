@@ -54,6 +54,12 @@ Enviamos dicha petición al Repeater con CTRL + R para poder modificarla y reenv
 
 Hay un detalle importante, nuestra petición no lleva ninguna cookie y el servidor nos asigna un sid nuevo en cada respuesta, por lo que cada envío comienza una partida desde la posición inicial. Esto nos favorece, ya que no tenemos que reiniciar el tablero para probar la jugada ganadora.
 
+En este punto, modificaremos el JSON para enviar directamente la jugada que la web nos bloqueaba, mover la torre de a1 a a8:
+
+```json
+{"from":"a1","to":"a8"}
+```
+
 Reenviamos la petición y listo, el servidor acepta el movimiento sin ningún problema, nos responde con el estado "checkmate", como ganador "white" ¡y nos entrega la flag! Con esto confirmamos que la restricción solo existía en el navegador.
 
 <img width="1860" height="891" alt="fools12" src="https://github.com/user-attachments/assets/42e37f4d-d8e3-4351-961d-8160fdca06a2" />
