@@ -52,6 +52,8 @@ Enviamos dicha petición al Repeater con CTRL + R para poder modificarla y reenv
 
 <img width="1860" height="891" alt="fools11" src="https://github.com/user-attachments/assets/59295b36-817b-4fbe-af55-b3e704ee1030" />
 
+Hay un detalle importante, nuestra petición no lleva ninguna cookie y el servidor nos asigna un sid nuevo en cada respuesta, por lo que cada envío comienza una partida desde la posición inicial. Esto nos favorece, ya que no tenemos que reiniciar el tablero para probar la jugada ganadora.
+
 <img width="1860" height="891" alt="fools12" src="https://github.com/user-attachments/assets/42e37f4d-d8e3-4351-961d-8160fdca06a2" />
 
 <img width="1860" height="891" alt="fools13" src="https://github.com/user-attachments/assets/7e5baaf0-0a46-400d-94a0-c385c61ca608" />
