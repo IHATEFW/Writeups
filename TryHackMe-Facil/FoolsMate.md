@@ -44,6 +44,8 @@ Para comprobar nuestra sospecha, abriremos Burp Suite desde la terminal, el cual
 
 <img width="1870" height="884" alt="fools9" src="https://github.com/user-attachments/assets/2b03a7e1-a90c-44a1-af38-7bdc3ef644b0" />
 
+Con el proxy configurado y el Intercept activado, volvemos a la web y realizamos un movimiento que sí esté permitido, por ejemplo, mover el peón de g2 a g3. Vemos que se intercepta una petición por POST a /api/move, que es el endpoint encargado de procesar las jugadas.
+
 <img width="1525" height="361" alt="fools10" src="https://github.com/user-attachments/assets/383c4dd3-43c6-4f8e-8387-27615d24e151" />
 
 <img width="1860" height="891" alt="fools11" src="https://github.com/user-attachments/assets/59295b36-817b-4fbe-af55-b3e704ee1030" />
